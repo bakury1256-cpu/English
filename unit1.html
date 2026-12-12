@@ -1,55 +1,332 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unit 1 | الملزمة الإلكترونية إنكليزي الثالث المتوسط</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>اللغة الإنجليزية | الثالث المتوسط – إعداد الأستاذ طه خليل المحمدي</title>
+<style>
+:root{--green:#155b45;--green2:#1f8060;--gold:#e4b84f;--ink:#182b27;--muted:#64756f;--paper:#f5f8f5;--card:#fff;--line:#dce7df;--soft:#eaf4ed;--shadow:0 10px 28px #153d2b12}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Cairo",sans-serif;line-height:1.9}
+header{background:linear-gradient(125deg,#10372f,#1e7657);color:white;padding:30px 18px 26px;border-bottom:5px solid var(--gold)}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}.eyebrow{color:#f2d98f;font-size:13px;font-weight:bold}.hero h1{font-size:clamp(25px,4vw,40px);margin:5px 0}.hero p{margin:4px 0;color:#e1eee7}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff40;border-radius:30px;padding:4px 12px;margin:8px 4px 0 0;font-size:13px}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 15px #123b320b}
+.navinner{display:flex;gap:8px;overflow:auto;padding:10px 0}.navinner a{white-space:nowrap;text-decoration:none;color:var(--green);font-size:13px;font-weight:bold;padding:7px 12px;border-radius:22px;background:var(--soft)}
+main{padding:24px 0 55px}.intro{background:#fff;border:1px solid var(--line);border-right:5px solid var(--gold);padding:16px 18px;border-radius:14px;box-shadow:var(--shadow);margin-bottom:20px}
+h2{font-size:23px;color:var(--green);margin:0 0 12px}h3{font-size:18px;color:#1c654c;margin:18px 0 8px}h4{margin:8px 0;color:#244c3e}
+section{scroll-margin-top:80px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0;box-shadow:var(--shadow)}
+.lessonhead{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px}.num{background:var(--green);color:white;border-radius:12px;padding:4px 12px;font-weight:bold}.sub{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.mini{background:#f7faf7;border:1px solid var(--line);padding:13px;border-radius:12px}
+.en{direction:ltr;text-align:left;font-family:"Poppins","Cairo",sans-serif;font-weight:600;color:#174d3a}.trans{color:#64756f;font-size:13px}
+.rule{background:#edf6ef;border-right:4px solid var(--green2);padding:12px 14px;border-radius:10px;margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}td,th{border:1px solid var(--line);padding:9px;text-align:center}th{background:#eaf4ed;color:var(--green)}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:9px 0;background:#fff}summary{cursor:pointer;color:var(--green);font-weight:bold}
+button{font-family:"Cairo",sans-serif;border:0;background:var(--green);color:#fff;padding:9px 15px;border-radius:9px;cursor:pointer;font-weight:bold}button.secondary{background:#eaf4ed;color:var(--green)}.answer{display:none;background:#edf6ef;padding:10px;border-radius:8px;margin-top:8px}.show{display:block}
+.q{padding:13px 0;border-bottom:1px dashed var(--line)}.q:last-child{border:0}.q label{display:block;margin:5px 0;cursor:pointer}.result{font-weight:bold;margin-top:12px;color:var(--green)}
+input[type=search]{font-family:"Cairo",sans-serif;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;margin:10px 0}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:600px){section{padding:15px}.navinner{padding-right:8px}.lessonhead{align-items:flex-start}}
+
+/* ===== Premium animated edition ===== */
+:root{--green:#8b5cf6;--green2:#22d3ee;--gold:#f6c85f;--ink:#f3f2ff;--muted:#b5b5d0;--paper:#080b1b;--card:#12162b;--line:#303451;--soft:#202545;--shadow:0 18px 50px #0008}
+html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 12% 8%,#25205a 0,transparent 32%),radial-gradient(ellipse at 90% 40%,#0d4352 0,transparent 28%),#080b1b;color:var(--ink);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+body:before{background:#8b5cf6;top:10%;right:-180px}body:after{background:#06b6d4;bottom:4%;left:-190px;animation-delay:-7s}
+@keyframes drift{from{transform:translate3d(0,-20px,0) scale(.9)}to{transform:translate3d(35px,35px,0) scale(1.18)}}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#11132d 0%,#28205a 48%,#07566a 100%);border:0;border-bottom:1px solid #ffffff30;padding:54px 18px 42px}
+header:before{content:"";position:absolute;inset:-50%;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 44px,#ffffff08 45px 46px);transform:rotate(-8deg);animation:shimmer 22s linear infinite}
+header:after{content:"✦";position:absolute;left:9%;top:18%;font-size:90px;color:#ffffff12;animation:spin 24s linear infinite}
+@keyframes shimmer{to{background-position:500px 0}}@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{color:#fff;text-shadow:0 5px 30px #9b8cff80;letter-spacing:.2px}.hero p{color:#e3e6ff}.eyebrow{color:#ffe19a;letter-spacing:1px}.tag{background:#ffffff12;border:1px solid #ffffff38;backdrop-filter:blur(8px);padding:6px 14px}
+.brandline{margin-top:17px;color:#e9e8ff;font-size:14px}.brandline strong{color:#ffe19a}
+.order-link{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:11px 20px;border-radius:999px;text-decoration:none;color:#11132d;font-weight:900;background:linear-gradient(100deg,#ffe08a,#f6c85f,#fff0b9);box-shadow:0 8px 30px #f6c85f40;transition:.25s;animation:pulseGlow 2.8s ease-in-out infinite}
+.order-link:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 12px 38px #f6c85f70}@keyframes pulseGlow{50%{box-shadow:0 8px 38px #f6c85f75}}
+nav{background:#0d1024eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(16px);box-shadow:0 8px 30px #0004}.navinner a{background:#1c2140;color:#dcdcff;border:1px solid #ffffff12;transition:.2s}.navinner a:hover{background:linear-gradient(100deg,#7048d8,#087c91);color:white;transform:translateY(-2px)}
+.intro,section{background:linear-gradient(145deg,#171b34f5,#101429f5);border:1px solid #ffffff16;border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.intro{border-right:4px solid var(--gold)}h2{color:#d8caff}h3{color:#80eaff}h4{color:#f2dcff}.lessonhead{border-color:#ffffff1b}.num{background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 5px 18px #8b5cf650}.sub,.trans,footer{color:#b7bad5}
+.mini{background:linear-gradient(145deg,#202644,#151a31);border:1px solid #ffffff15;border-radius:15px;transition:transform .25s,border-color .25s,box-shadow .25s}.mini:hover{transform:translateY(-5px);border-color:#8b5cf6;box-shadow:0 12px 28px #0005}
+.en{color:#8cecff}.rule{background:#1b2840;border-right:4px solid #22d3ee;color:#e8eaff}
+table{color:#e9eaff}td,th{border-color:#343a5b}th{background:#27264c;color:#ffe19a}details{background:#171b34;border-color:#343a5b}summary{color:#8cecff}button{background:linear-gradient(110deg,#7651df,#087e9a);box-shadow:0 5px 16px #0004;transition:.2s}button:hover{transform:translateY(-2px);filter:brightness(1.13)}button.secondary{background:#272c4b;color:#e4e4ff}input[type=search]{background:#11162c;border-color:#42496d;color:#fff}input{accent-color:#8b5cf6}.answer{background:#1b2840;color:#fff}.result{color:#8cecff}
+section{opacity:0;transform:translateY(24px);animation:riseIn .7s ease forwards}section:nth-of-type(1){animation-delay:.05s}section:nth-of-type(2){animation-delay:.1s}@keyframes riseIn{to{opacity:1;transform:translateY(0)}}
+section.reveal-ready{animation:none;opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}section.reveal-ready.visible{opacity:1;transform:translateY(0)}
+footer{margin-top:25px;padding:30px 18px 40px;border-top:1px solid #ffffff18;line-height:2.2}footer .teacher{color:#ffe19a;font-weight:900;font-size:17px}footer .office{display:inline-block;color:#101329;background:linear-gradient(100deg,#ffe08a,#f6c85f);padding:7px 17px;border-radius:30px;text-decoration:none;font-weight:900;margin:8px 0;transition:.2s}footer .office:hover{transform:scale(1.05)}
+@media(max-width:600px){header{padding:42px 16px 32px}.hero h1{line-height:1.5}.order-link{font-size:14px}.mini:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}section{opacity:1;transform:none}}
+
+
+/* Cross-device compatibility: phones, tablets, laptops and large screens */
+html{width:100%;max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;min-width:0;min-height:100vh}
+img,video,iframe{max-width:100%;height:auto}
+.wrap{width:100%;max-width:1100px}
+.navinner{scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+main{min-width:0}
+section,.intro,.mini{min-width:0;overflow-wrap:anywhere}
+.en{overflow-wrap:anywhere;word-break:normal}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-scroll table{min-width:520px}
+button,input,select,textarea{max-width:100%;font-size:16px;touch-action:manipulation}
+button{min-height:42px}
+@media(max-width:768px){
+ .wrap{padding-left:13px;padding-right:13px}
+ header{padding:38px 14px 30px}
+ .hero h1{font-size:clamp(23px,6vw,34px)}
+ .hero p{font-size:15px}
+ nav{position:sticky;top:0}
+ .navinner{gap:6px;padding:8px 0}
+ .navinner a{font-size:12px;padding:8px 11px}
+ main{padding-top:16px}
+ section{margin:13px 0;padding:15px;border-radius:16px}
+ h2{font-size:clamp(19px,4.8vw,23px)}
+ h3{font-size:17px}
+ .lessonhead{gap:9px}
+ .print-tools{align-items:stretch!important}
+ .print-tools input{min-width:100%!important}
+ .print-tools button{width:100%}
+ footer{padding:24px 12px}
+}
+@media(max-width:380px){
+ .wrap{padding-left:10px;padding-right:10px}
+ .tag{font-size:11px;padding:5px 9px}
+ section{padding:12px}
+ .num{padding:3px 9px}
+ .grid{grid-template-columns:1fr}
+}
+@media(min-width:769px) and (max-width:1100px){.wrap{padding-left:22px;padding-right:22px}.grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(hover:none){.mini:hover,button:hover,.order-link:hover,footer .office:hover{transform:none;filter:none}}
+
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;color:#111!important;overflow:visible!important;font-family:"Cairo",sans-serif!important}
+  body:before,body:after,header:before,header:after{display:none!important}
+  header{background:#fff!important;color:#111!important;border:0!important;border-bottom:2px solid #222!important;padding:10px 0!important}
+  .hero h1,.hero p,.eyebrow,.brandline,.brandline strong{color:#111!important;text-shadow:none!important}
+  .tag{background:#eee!important;color:#111!important;border:1px solid #aaa!important}
+  nav,.print-tools,button,.result{display:none!important}
+  main.wrap{max-width:none!important;padding:0!important}
+  .intro,section,.mini,details,.rule{background:#fff!important;color:#111!important;box-shadow:none!important;backdrop-filter:none!important;border:1px solid #bbb!important;break-inside:avoid;opacity:1!important;transform:none!important;animation:none!important}
+  h2,h3,h4,.en,.trans,summary,footer,.teacher{color:#111!important}
+  th{background:#eee!important;color:#111!important}
+  td,th{border:1px solid #999!important}
+  details{break-inside:avoid}
+  details:not([open])>*:not(summary){display:block!important}
+  a{color:#111!important;text-decoration:none!important}
+  section{margin:10px 0!important;padding:12px!important}
+  .grid{grid-template-columns:repeat(2,1fr)!important}
+}
+</style>
 </head>
-<body data-unit="1">
+<body>
+<header><div class="wrap hero">
+<div class="eyebrow">ملزمة تعليمية تفاعلية • المنهج العراقي</div>
+<h1>اللغة الإنجليزية – الثالث المتوسط</h1>
+<p>Unit 1: Describing things | شرح تفصيلي من الصفر</p>
+<span class="tag">شرح + ملخصات</span><span class="tag">تمارين وحلول</span><span class="tag">وزاريات 2017–2023</span><span class="tag">اختبارات تفاعلية</span>
+<div class="brandline">إعداد الملزمة: <strong>الأستاذ طه خليل المحمدي</strong></div>
+</div></header>
+<nav><div class="wrap navinner">
+<a href="#start">ابدأ هنا</a><a href="#mall">Lesson 1: At the mall</a><a href="#time">Lesson 2: Time</a><a href="#car">Lesson 3: Car of the Year</a><a href="#buy">Lesson 4: Buying & selling</a><a href="#purpose">Lesson 5: What are they for?</a><a href="#describe">Lesson 6: What do they look like?</a><a href="#friends">Lesson 7: Good friends</a><a href="#advert">Lesson 8: Writing an advert</a><a href="#exam">الوزاريات والاختبار</a>
+</div></nav>
+<main class="wrap">
+<div class="intro" id="start"><h2>شلون تستخدم الملزمة؟</h2>
+اقرأ الشرح أولاً، ثم احفظ الملخص، وبعدها حل التمارين بنفسك قبل فتح الإجابة. محتوى الدروس مبني على صفحات الوحدة الأولى الظاهرة في كتاب الطالب وكتاب النشاط، والأسئلة الوزارية مصنفة حسب الموضوع. لا تعتبر الأسئلة الإضافية بديلاً عن نص الكتاب.
+</div>
+<div class="print-tools" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px">
+<input type="search" id="search" placeholder="ابحث داخل الملزمة: escalator, there are, quite..." oninput="filterContent()" style="flex:1;min-width:220px;margin:0">
+<button type="button" class="print-unit" onclick="printUnit()">🖨️ طباعة الوحدة كاملة</button>
+</div>
 
-  <header>
-    <div class="header-container">
-      <div class="brand-title">
-        <h1>الملزمة الإلكترونية الشاملة <span>English for Iraq</span></h1>
-        <p>الصف الثالث المتوسط — شرح جميع المواضيع + حلول كتاب النشاط + الأسئلة الوزارية لكل وحدة</p>
-        <p style="font-size:0.82rem; margin-top:0.35rem;">
-          صفحات الوحدات المستقلة: <a href="index.html" style="color:#fff; font-weight:700;">الرئيسية</a> | <span class="en"><a href="unit1.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 1</a> | <a href="unit2.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 2</a> | <a href="unit3.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 3</a> | <a href="unit4.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 4</a> | <a href="unit5.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 5</a> | <a href="unit6.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 6</a> | <a href="unit7.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 7</a> | <a href="unit8.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 8</a></span>
-        </p>
-      </div>
-      <div class="header-actions">
-        <button class="btn btn-gold" id="toggleAllAnswersBtn">إظهار جميع الإجابات الوزارية</button>
-        <button class="btn btn-outline" onclick="window.print()">🖨️ طباعة / حفظ PDF</button>
-      </div>
-    </div>
-  </header>
+<section id="mall">
+<div class="lessonhead"><span class="num">1</span><div><h2>Lesson 1: At the mall</h2><div class="sub">في مركز التسوق – وصف الأماكن</div></div></div>
+<h3>أولاً: مفردات الدرس</h3>
+<div class="grid">
+<div class="mini"><b class="en">mall</b><br>مركز تسوق</div><div class="mini"><b class="en">cinema</b><br>سينما</div><div class="mini"><b class="en">clock</b><br>ساعة</div><div class="mini"><b class="en">escalator</b><br>سلم كهربائي</div><div class="mini"><b class="en">information desk</b><br>مكتب الاستعلامات</div><div class="mini"><b class="en">lift</b><br>مصعد</div><div class="mini"><b class="en">plant</b><br>نبات</div><div class="mini"><b class="en">queue</b><br>طابور</div><div class="mini"><b class="en">security guard</b><br>حارس أمن</div><div class="mini"><b class="en">shop assistant</b><br>موظف/مساعد متجر</div><div class="mini"><b class="en">supermarket</b><br>سوبرماركت</div><div class="mini"><b class="en">sweet shop</b><br>محل حلويات</div>
+</div>
+<h3>ثانياً: قاعدة وصف الأماكن There is / There are</h3>
+<p>نستخدم <b class="en">There is</b> عندما نتحدث عن شيء واحد، ونستخدم <b class="en">There are</b> عندما نتحدث عن شيئين أو أكثر.</p>
+<table><tr><th>الصيغة</th><th>متى نستخدمها؟</th><th>مثال</th></tr>
+<tr><td class="en">There is</td><td>مفرد</td><td class="en">There is an escalator.</td></tr>
+<tr><td class="en">There are</td><td>جمع</td><td class="en">There are many shops.</td></tr>
+<tr><td class="en">There isn't</td><td>نفي المفرد</td><td class="en">There isn't a supermarket.</td></tr>
+<tr><td class="en">There aren't</td><td>نفي الجمع</td><td class="en">There aren't any sweet shops.</td></tr></table>
+<div class="rule"><b>ملاحظة مهمة:</b> بعد <span class="en">There is</span> يأتي اسم مفرد غالباً مع a/an، وبعد <span class="en">There are</span> يأتي اسم جمع. في النفي نستخدم <span class="en">any</span> غالباً مع الجمع.</div>
+<h4>السؤال</h4><p class="en">Is there a cinema? → Yes, there is. / No, there isn't.</p><p class="en">Are there any shops? → Yes, there are. / No, there aren't.</p>
+<h3>ثالثاً: It has / It doesn't have</h3>
+<p>نستخدم <span class="en">It has</span> لذكر شيء يمتلكه المكان، و<span class="en">It doesn't have</span> للنفي.</p>
+<div class="grid"><div class="mini en">The mall has a car park.<br><span class="trans">المول يحتوي على موقف سيارات.</span></div><div class="mini en">The mall doesn't have a swimming pool.<br><span class="trans">المول لا يحتوي على مسبح.</span></div></div>
+<h3>رابعاً: أمثلة محلولة</h3>
+<div class="mini"><p class="en">1. ______ an information desk in the mall.</p><b>الحل:</b> There is – لأن مكتب الاستعلامات مفرد.</div>
+<div class="mini"><p class="en">2. ______ lots of clothes shops.</p><b>الحل:</b> There are – لأن shops جمع.</div>
+<div class="mini"><p class="en">3. The mall ______ a swimming pool.</p><b>الحل:</b> doesn't have – لأن الجملة تنفي وجود المسبح.</div>
+<h3>خامساً: تمارين كتاب النشاط – صفحة 4–5</h3>
+<p>التمرين الأول: صِل بداية الجملة بما يناسبها.</p>
+<table><tr><th>البداية</th><th>الإكمال الصحيح</th></tr><tr><td class="en">It</td><td>has a supermarket.</td></tr><tr><td class="en">There's an</td><td>escalator.</td></tr><tr><td class="en">There isn't</td><td>an information desk.</td></tr><tr><td class="en">There are</td><td>lots of plants.</td></tr><tr><td class="en">There aren't</td><td>any cars.</td></tr><tr><td class="en">It doesn't</td><td>have a swimming pool.</td></tr></table>
+<p class="trans">ملاحظة: هذا التمرين يعتمد على المطابقة في كتاب النشاط؛ راجع الجملة كاملة عند الحل.</p>
+<p>التمرين الثاني: اكتب جُملاً عن الصورة باستعمال There is/There isn't وThere are/There aren't. نموذج:</p>
+<ul><li class="en">There is a clock.</li><li class="en">There is an escalator.</li><li class="en">There are some plants.</li><li class="en">There is an information desk.</li></ul>
+<h3>سادساً: وزاريات هذا الموضوع</h3>
+<ul>
+<li><span class="en">There is an escalator in the mall. (Question)</span> – حوّل إلى سؤال: <b class="en">Is there an escalator in the mall?</b> (2019)</li>
+<li><span class="en">Are there ____ sweet shops near your house? (some / a lot of / any)</span> – الإجابة: <b class="en">any</b> (2019)</li>
+<li><span class="en">The mall ____ a swimming pool. (having / doesn't have / have)</span> – الإجابة: <b class="en">doesn't have</b> (2021)</li>
+<li><span class="en">____ are many new exciting shops. (their / there / they're)</span> – الإجابة: <b class="en">There</b> (2021)</li>
+</ul>
+</section>
 
-  <nav class="unit-nav">
-    <div class="unit-nav-inner" id="unitNav"></div>
-  </nav>
+<section id="time">
+<div class="lessonhead"><span class="num">2</span><div><h2>Lesson 2: Hurry up! It's time to go!</h2><div class="sub">قراءة الوقت والتعبير عن الأنشطة الجارية</div></div></div>
+<h3>أولاً: قراءة الوقت Telling the time</h3>
+<p>نقرأ الساعة بطريقتين: نذكر الساعة ثم الدقائق، أو نستخدم past للدقائق بعد الساعة وto للدقائق المتبقية للساعة التالية.</p>
+<table><tr><th>الوقت</th><th>القراءة</th><th>المعنى</th></tr>
+<tr><td>3:10</td><td class="en">ten past three</td><td>الثالثة وعشر دقائق</td></tr><tr><td>3:15</td><td class="en">a quarter past three</td><td>الثالثة والربع</td></tr><tr><td>3:30</td><td class="en">half past three</td><td>الثالثة والنصف</td></tr><tr><td>3:40</td><td class="en">twenty to four</td><td>الرابعة إلا عشرين</td></tr><tr><td>3:45</td><td class="en">a quarter to four</td><td>الرابعة إلا ربعاً</td></tr><tr><td>3:50</td><td class="en">ten to four</td><td>الرابعة إلا عشر دقائق</td></tr></table>
+<div class="rule"><b>قاعدة سهلة:</b> من الدقيقة 1 إلى 30 نستخدم <span class="en">past</span>، وبعد 30 نستخدم <span class="en">to</span> ونحسب كم دقيقة بقيت للساعة التالية. 15 = quarter، و30 = half.</div>
+<h3>أمثلة وزارية محلولة</h3>
+<ul><li>15:10 = <b class="en">It's ten past three.</b></li><li>13:15 = <b class="en">It's a quarter past one.</b></li><li>16:40 = <b class="en">It's twenty to five.</b></li><li>21:30 = <b class="en">It's half past nine.</b></li><li>15:00 = <b class="en">It's three o'clock.</b></li></ul>
+<h3>ثانياً: Present Continuous – المضارع المستمر</h3>
+<p>نستخدمه للتعبير عن فعل يحدث الآن أو في هذه اللحظة.</p>
+<div class="rule"><b>التركيب:</b> Subject + am/is/are + verb-ing</div>
+<table><tr><th>الفاعل</th><th>الفعل المساعد</th><th>مثال</th></tr><tr><td>I</td><td class="en">am</td><td class="en">I am reading.</td></tr><tr><td>He / She / It</td><td class="en">is</td><td class="en">She is waiting.</td></tr><tr><td>You / We / They</td><td class="en">are</td><td class="en">They are shopping.</td></tr></table>
+<p><b>النفي:</b> نضيف not بعد am/is/are: <span class="en">He isn't running.</span></p>
+<p><b>السؤال:</b> نقدم am/is/are على الفاعل: <span class="en">Are they waiting?</span></p>
+<p><b>كلمات دالة:</b> <span class="en">now, at the moment, at this moment</span>.</p>
+<h3>تكوين ing</h3><ul><li class="en">read → reading</li><li class="en">wait → waiting</li><li class="en">make → making (نحذف e)</li><li class="en">run → running (نضاعف الحرف الأخير في بعض الأفعال القصيرة)</li></ul>
+<h3>وزاريات</h3>
+<ul><li class="en">The students ______ English at this moment. (are reading / will read / were reading) – <b>are reading</b> (2019)</li><li class="en">I'm ______ a good book at the moment. (read / to read / reading) – <b>reading</b> (2022 تمهيدي، 2023)</li></ul>
+<h3>تعبيرات المحادثة</h3><ul><li class="en">Hurry up, then! – أسرع إذن!</li><li class="en">Look! – انظر!</li><li class="en">Come back right now. – عُد الآن حالاً.</li><li class="en">I'm really sorry, Mum. – أنا آسف جداً أمي.</li><li class="en">See you in a minute. – أراك بعد دقيقة.</li><li class="en">I'm waiting in a queue. – أنا أنتظر في طابور.</li></ul>
+</section>
 
-  <main class="container">
-    <div class="toolbar">
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="ابحث عن قاعدة، تمرين، كلمة، أو سؤال وزاري داخل الوحدة..." />
-      </div>
-      <div class="section-filters">
-        <button class="filter-pill active" data-filter="all">الكل</button>
-        <button class="filter-pill" data-filter="grammar">الشرح والقواعد</button>
-        <button class="filter-pill" data-filter="reading">القطع والقصص</button>
-        <button class="filter-pill" data-filter="ab">حلول النشاط</button>
-        <button class="filter-pill" data-filter="ministerial">الوزاريات</button>
-      </div>
-    </div>
+<section id="car">
+<div class="lessonhead"><span class="num">3</span><div><h2>Lesson 3: Car of the Year!</h2><div class="sub">سيارة العام – فهم المقروء والمفردات</div></div></div>
+<h3>مفردات ومواصفات السيارة</h3>
+<div class="grid"><div class="mini"><b class="en">airbags</b><br>وسائد هوائية</div><div class="mini"><b class="en">Bluetooth connection</b><br>اتصال بلوتوث</div><div class="mini"><b class="en">electric windows</b><br>نوافذ كهربائية</div><div class="mini"><b class="en">GPS</b><br>نظام تحديد المواقع</div><div class="mini"><b class="en">sunroof</b><br>فتحة سقف</div><div class="mini"><b class="en">tinted windows</b><br>نوافذ مظللة</div><div class="mini"><b class="en">engine</b><br>محرك</div><div class="mini"><b class="en">warranty</b><br>كفالة/ضمان</div><div class="mini"><b class="en">hybrid</b><br>هجين</div><div class="mini"><b class="en">fuel-saving</b><br>موفر للوقود</div></div>
+<h3>ملخص نص Panther 3.0D</h3>
+<ul><li>اسم السيارة: <b class="en">The Panther 3.0D</b>.</li><li>تتسع لثمانية أشخاص: <b class="en">It has seats for eight people.</b></li><li>هي سيارة هجينة تجمع محركاً كهربائياً ومحرك بنزين.</li><li>موفرة للوقود وصديقة للبيئة وتساعد على توفير المال.</li><li>تحتوي على خصائص أمان مثل الوسائد الهوائية، وخصائص إضافية مثل GPS وsunroof وBluetooth.</li><li>تحتوي على مساحة للأمتعة، ولها ضمان لمدة أربع سنوات.</li><li>النص يصفها بأنها آمنة وليست باهظة جداً، وتعد سيارة العام.</li></ul>
+<h3>أسئلة فهم مع الأجوبة</h3>
+<details><summary>What is the name of the car of the year?</summary><p class="en">The Panther 3.0D.</p></details>
+<details><summary>How many seats does the Panther 3.0D have?</summary><p class="en">Eight seats.</p></details>
+<details><summary>How long is its warranty?</summary><p class="en">Four years.</p></details>
+<details><summary>Is the Panther a safe or dangerous car?</summary><p class="en">A safe car.</p></details>
+<details><summary>What are some safety features?</summary><p class="en">Airbags and other safety features for the driver and passengers.</p></details>
+<h3>وزاريات النص</h3>
+<ul><li>True/False: The Panther 3.0D has seats for eight people. – <b>True</b> (2017–2018)</li><li>How many seats does it have? – <b>Eight seats</b> (2017)</li><li>What is the name of the car of the year? – <b>The Panther 3.0D</b> (2021، 2023)</li><li>The Panther has a warranty for ____ years (two / three / four). – <b>four</b> (2023)</li><li>Is the Panther 3.0D very expensive or quite cheap? – <b>Quite cheap</b> (2023)</li></ul>
+<h3>quite و really</h3>
+<p>الكلمتان تأتيان قبل الصفة لتغيير قوتها:</p><ul><li><span class="en">quite</span> = إلى حدّ ما / نوعاً ما، تجعل الصفة أقل قوة.</li><li><span class="en">really</span> = جداً / حقاً، تجعل الصفة أقوى.</li></ul>
+<p class="en">The car is quite fast. / The car is really fast.</p>
+<p class="trans">ملاحظة: اختيار quite أو really يعتمد على معنى الجملة وسياقها؛ في سؤال الوزاري: The Panther is (quite / really) fast. You have to be careful! الإجابة المتوقعة really.</p>
+</section>
 
-    <div id="contentArea"></div>
-  </main>
+<section id="buy">
+<div class="lessonhead"><span class="num">4</span><div><h2>Lesson 4: Buying and selling</h2><div class="sub">البيع والشراء – الكلمات المركبة وإعطاء الأسباب</div></div></div>
+<h3>Compound words – الكلمات المركبة</h3>
+<p>قد تتكون بعض الكلمات الإنجليزية من كلمتين، وغالباً تكونان اسمين، لتكوين معنى جديد.</p>
+<table><tr><th>الكلمة</th><th>المعنى</th></tr><tr><td class="en">windproof</td><td>مقاوم للرياح</td></tr><tr><td class="en">disc brakes</td><td>مكابح الأقراص</td></tr><tr><td class="en">information desk</td><td>مكتب استعلامات</td></tr><tr><td class="en">shop assistant</td><td>مساعد متجر</td></tr><tr><td class="en">swimming pool</td><td>مسبح</td></tr><tr><td class="en">video game</td><td>لعبة فيديو</td></tr><tr><td class="en">sunroof</td><td>فتحة سقف</td></tr><tr><td class="en">car park</td><td>موقف سيارات</td></tr></table>
+<h3>Giving reasons – إعطاء الأسباب</h3>
+<p>نستخدم تراكيب مختلفة لشرح فائدة الشيء أو سبب وجوده.</p>
+<div class="rule"><b class="en">to + infinitive</b><br>لبيان الغرض: <span class="en">There are disc brakes to help you stop quickly.</span><br>توجد مكابح لتساعدك على التوقف بسرعة.</div>
+<div class="rule"><b class="en">so (that) + subject + can/can't</b><br><span class="en">Cars have GPS so that drivers can't get lost.</span><br>السيارات فيها GPS لكي لا يضل السائقون الطريق.</div>
+<div class="rule"><b class="en">so + subject + can/can't</b><br><span class="en">The car has a CD player, so you can listen to music.</span></div>
+<p><b>انتبه:</b> بعد <span class="en">to</span> يأتي الفعل بصيغته الأساسية، أما بعد <span class="en">so that</span> فيأتي فاعل ثم can/can't ثم الفعل.</p>
+<h3>تمارين محلولة</h3>
+<ul><li class="en">There are disc brakes ____ help you stop quickly. (to / because / so) – <b>to</b></li><li class="en">Cars have GPS ____ drivers can't get lost. (because / so that) – <b>so that</b></li><li class="en">The car has air conditioning to help you ____. (listen to music / keep cool) – <b>keep cool</b></li><li class="en">The car has a CD player. (Use: so you can) – <b class="en">The car has a CD player, so you can listen to music.</b></li></ul>
+<h3>وزاريات</h3>
+<ul><li>Cars have GPS so that you (can / can't) be lost. – <b>can't</b> (2017)</li><li>Cars have GPS (because / so that) drivers can't be lost. – <b>so that</b> (2018)</li><li>Cars have air conditioning ____ help you keep cool. – <b>to</b> (2019)</li><li>There are disc brakes (to help / help / helped) you stop quickly. – <b>to help</b> (2023)</li><li>Skateboard comes with a book (to help / and / but) you learn more about it. – <b>to help</b> (2023)</li></ul>
+</section>
 
-  <footer>
-    <p>الملزمة الإلكترونية التفاعلية لمادة اللغة الإنكليزية — الصف الثالث المتوسط (المنهج العراقي)</p>
-  </footer>
+<section id="purpose">
+<div class="lessonhead"><span class="num">5</span><div><h2>Lesson 5: What are they for?</h2><div class="sub">ما فائدة هذه الأشياء؟ – الإعلانات والصفات</div></div></div>
+<h3>فهم الإعلانات</h3><p>يعرض الدرس إعلانات لأشياء مثل غطاء الهاتف، النظارات الشمسية، الأحذية الرياضية وألواح التزلج. المطلوب فهم فائدة المنتج ومطابقة الإعلان مع رأي الشخص.</p>
+<div class="grid"><div class="mini"><b class="en">waterproof</b><br>مقاوم للماء</div><div class="mini"><b class="en">scratch-resistant</b><br>مقاوم للخدش</div><div class="mini"><b class="en">comfortable</b><br>مريح</div><div class="mini"><b class="en">stylish</b><br>أنيق</div><div class="mini"><b class="en">colourful</b><br>ملوّن</div><div class="mini"><b class="en">narrow</b><br>ضيّق</div><div class="mini"><b class="en">wide</b><br>واسع</div><div class="mini"><b class="en">lightweight</b><br>خفيف الوزن</div></div>
+<h3>صفات لوصف المنتجات</h3><p>نستخدم الصفة لإعطاء معلومات عن الاسم: <span class="en">a comfortable shoe, a lightweight tent, a stylish watch</span>.</p>
+<h3>تمارين النشاط</h3>
+<p>في نشاط كتاب التمارين تظهر إعلانات لساعة ذكية ومكبر صوت بلوتوث. ابحث عن الصفات التي تصف الشكل أو الوزن أو سهولة الاستخدام، مثل:</p>
+<ul><li class="en">slim = thin (نحيف)</li><li class="en">easy = not difficult (سهل)</li><li class="en">various = different (متنوع)</li><li class="en">attractive = good-looking (جذاب)</li><li class="en">portable = can be moved (سهل الحمل/النقل)</li></ul>
+</section>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<section id="describe">
+<div class="lessonhead"><span class="num">6</span><div><h2>Lesson 6: What do they look like?</h2><div class="sub">كيف يبدو شكلهم؟ – وصف الأشخاص وترتيب الصفات</div></div></div>
+<h3>وصف المظهر</h3>
+<table><tr><th>الصفة/التركيب</th><th>المعنى</th><th>مثال</th></tr><tr><td class="en">tall / short</td><td>طويل / قصير</td><td class="en">He is quite tall.</td></tr><tr><td class="en">thin / fat</td><td>نحيف / سمين</td><td class="en">She is a bit thin.</td></tr><tr><td class="en">straight hair</td><td>شعر مستقيم</td><td class="en">She has straight hair.</td></tr><tr><td class="en">curly hair</td><td>شعر مجعد</td><td class="en">He has curly hair.</td></tr><tr><td class="en">black / brown hair</td><td>شعر أسود / بني</td><td class="en">He has black hair.</td></tr><tr><td class="en">blue / brown eyes</td><td>عيون زرقاء / بنية</td><td class="en">She has brown eyes.</td></tr></table>
+<h3>ترتيب الصفات Order of adjectives</h3>
+<p>عندما تأتي أكثر من صفة قبل الاسم، نرتبها بطريقة طبيعية. أمثلة الوحدة تركز على الترتيب بين الرأي/الجمال، شكل الشعر، اللون، ثم الاسم.</p>
+<div class="rule"><b>تذكر النماذج الموجودة في المنهج:</b><br><span class="en">beautiful curly black hair</span><br><span class="en">beautiful straight black hair</span><br><span class="en">a nice French cotton shirt</span></div>
+<h3>الوصف المؤدب Polite description</h3>
+<p>نخفف العبارة المباشرة أو القاسية باستعمال <span class="en">not very</span> أو <span class="en">not very good at</span> حسب الجملة.</p>
+<table><tr><th>مباشر</th><th>أكثر أدباً</th></tr><tr><td class="en">He is fat.</td><td class="en">He is not very fat.</td></tr><tr><td class="en">She is short.</td><td class="en">She is not very tall.</td></tr><tr><td class="en">He is bad at English.</td><td class="en">He is not very good at English.</td></tr><tr><td class="en">She can't sing.</td><td class="en">She's not very good at singing.</td></tr><tr><td class="en">He is unfriendly.</td><td class="en">He isn't very friendly.</td></tr></table>
+<p class="trans">تنبيه: بعض صيغ إعادة الكتابة الوزارية تتطلب المحافظة على الكلمة المعطاة أو الفراغ المحدد؛ اقرأ المطلوب حرفياً.</p>
+<h3>وزاريات ترتيب الصفات</h3>
+<ul><li class="en">She has ______ hair. (black, beautiful) – <b>beautiful black hair</b></li><li class="en">Nada has ______ hair. (beautiful curly black / black beautiful curly / curly black beautiful) – <b>beautiful curly black</b> (2017)</li><li class="en">Hana'a bought two ______ shirts last week. – <b>nice French cotton</b> (2019)</li><li class="en">Noor is wearing (a bag pink / a pink bag / bag a pink) – <b>a pink bag</b> (2023)</li></ul>
+<h3>وزاريات الوصف المؤدب</h3>
+<ul><li class="en">She is short. → She is <b>not very tall</b>.</li><li class="en">He is unfriendly. → He isn't <b>very friendly</b>.</li><li class="en">She is bad at physics. → She is <b>not very good</b> at physics.</li><li class="en">He is stupid. → He is not very <b>clever</b>.</li></ul>
+</section>
+
+<section id="friends">
+<div class="lessonhead"><span class="num">7</span><div><h2>Lesson 7: Good friends</h2><div class="sub">الأصدقاء الجيدون – قراءة رسائل البريد ووصف الشخصية</div></div></div>
+<h3>صفات الشخصية</h3>
+<div class="grid"><div class="mini"><b class="en">creative</b><br>مبدع</div><div class="mini"><b class="en">helpful</b><br>متعاون</div><div class="mini"><b class="en">kind</b><br>طيب</div><div class="mini"><b class="en">friendly</b><br>ودود</div><div class="mini"><b class="en">hard-working</b><br>مجتهد</div><div class="mini"><b class="en">sporty</b><br>رياضي</div><div class="mini"><b class="en">clever</b><br>ذكي</div><div class="mini"><b class="en">talkative</b><br>ثرثار / كثير الكلام</div><div class="mini"><b class="en">musical</b><br>موهوب موسيقياً</div><div class="mini"><b class="en">artistic</b><br>فني / موهوب بالفن</div></div>
+<h3>فهم الرسائل</h3><p>تتحدث الرسالة الأولى عن Sally، وهي مبدعة وتحب دروس الفن، وتساعد الآخرين، وهي طيبة وودودة. وتتحدث الرسالة الثانية عن Ahmed، وهو مجتهد ورياضي ويجيد مواد دراسية متعددة، كما أنه طويل ونحيف وله شعر أسود مستقيم.</p>
+<h3>كيف نجيب عن أسئلة القراءة؟</h3><div class="rule">اقرأ السؤال وحدد الكلمة المفتاحية، ثم ابحث عن الجملة التي تحمل المعلومة في النص. أجب بجملة قصيرة كاملة، ولا تضف معلومة غير موجودة بالنص.</div>
+<ul><li class="en">Who is good at Maths? – Zaid says Ahmed is good at Maths and English; Sally likes Maths but is not very good at it.</li><li class="en">Who is sporty? – Ahmed.</li><li class="en">Who is friendly? – Sally and Ahmed are both described as kind; Sally is explicitly described as friendly.</li></ul>
+</section>
+
+<section id="advert">
+<div class="lessonhead"><span class="num">8</span><div><h2>Lesson 8: Writing an advert</h2><div class="sub">كتابة إعلان – وصف منتج وإقناع القارئ</div></div></div>
+<h3>مكونات الإعلان الجيد</h3><ol><li><b>عنوان جذاب:</b> اسم المنتج أو عبارة تشد الانتباه.</li><li><b>وصف المنتج:</b> الحجم، اللون، الوزن، الشكل أو المادة.</li><li><b>المميزات:</b> ماذا يستطيع المنتج أن يفعل؟</li><li><b>الفائدة:</b> لماذا يشتريه القارئ؟</li><li><b>السعر ومعلومات الشراء:</b> إذا كانت متوفرة في السؤال.</li></ol>
+<h3>صفات المقارنة في إعلانات الساعات</h3>
+<ul><li class="en">expensive / less expensive – غالي / أقل كلفة</li><li class="en">lightweight – خفيف الوزن</li><li class="en">water-resistant – مقاوم للماء</li><li class="en">battery life – عمر البطارية</li><li class="en">available in six colours – متوفر بستة ألوان</li><li class="en">easy to set up and use – سهل الإعداد والاستخدام</li></ul>
+<h3>نموذج إعلان تدريبي</h3>
+<div class="mini"><h4 class="en">A SMART WATCH FOR EVERYONE!</h4><p class="en">This stylish and lightweight watch is easy to use. It has a long battery life and comes in different colours. Buy one today!</p><p class="trans">هذه ساعة أنيقة وخفيفة وسهلة الاستخدام، بطاريتها تدوم طويلاً ومتوفرة بألوان مختلفة. اشترِ واحدة اليوم!</p></div>
+</section>
+
+<section id="exam">
+<div class="lessonhead"><span class="num">★</span><div><h2>مراجعة وزارية واختبار الوحدة</h2><div class="sub">أسئلة مختارة من ملف الوزاريات المرفق – 2017 إلى 2023</div></div></div>
+<h3>نقاط متكررة تستحق التركيز</h3>
+<ul><li>There is / There are / It has.</li><li>Telling the time.</li><li>Present Continuous مع at the moment وat this moment.</li><li>quite / really.</li><li>Giving reasons: to / so / so that.</li><li>Polite description.</li><li>Order of adjectives.</li><li>Car of the Year – Panther 3.0D.</li></ul>
+<h3>اختبار تفاعلي – اختر الإجابة الصحيحة</h3>
+<div id="quiz">
+<div class="q" data-answer="b"><b>1. ______ an escalator in the mall.</b><label><input type="radio" name="q1" value="a"> There are</label><label><input type="radio" name="q1" value="b"> There is</label><label><input type="radio" name="q1" value="c"> It are</label><small class="trans">الموضوع: وصف الأماكن</small></div>
+<div class="q" data-answer="c"><b>2. Are there ______ sweet shops?</b><label><input type="radio" name="q2" value="a"> some</label><label><input type="radio" name="q2" value="b"> a</label><label><input type="radio" name="q2" value="c"> any</label></div>
+<div class="q" data-answer="a"><b>3. The students ______ English now.</b><label><input type="radio" name="q3" value="a"> are reading</label><label><input type="radio" name="q3" value="b"> reads</label><label><input type="radio" name="q3" value="c"> read</label></div>
+<div class="q" data-answer="b"><b>4. 15:15 =</b><label><input type="radio" name="q4" value="a"> quarter to three</label><label><input type="radio" name="q4" value="b"> a quarter past three</label><label><input type="radio" name="q4" value="c"> half past three</label></div>
+<div class="q" data-answer="c"><b>5. The Panther has a warranty for ______ years.</b><label><input type="radio" name="q5" value="a"> two</label><label><input type="radio" name="q5" value="b"> three</label><label><input type="radio" name="q5" value="c"> four</label></div>
+<div class="q" data-answer="a"><b>6. There are disc brakes ______ help you stop quickly.</b><label><input type="radio" name="q6" value="a"> to</label><label><input type="radio" name="q6" value="b"> because</label><label><input type="radio" name="q6" value="c"> so that</label></div>
+<div class="q" data-answer="b"><b>7. Noor is wearing ______.</b><label><input type="radio" name="q7" value="a"> a bag pink</label><label><input type="radio" name="q7" value="b"> a pink bag</label><label><input type="radio" name="q7" value="c"> bag a pink</label></div>
+<div class="q" data-answer="c"><b>8. She is short. More polite: She is ______.</b><label><input type="radio" name="q8" value="a"> very tall</label><label><input type="radio" name="q8" value="b"> not tall very</label><label><input type="radio" name="q8" value="c"> not very tall</label></div>
+<div class="q" data-answer="a"><b>9. The car has a CD player, ______ you can listen to music.</b><label><input type="radio" name="q9" value="a"> so</label><label><input type="radio" name="q9" value="b"> because</label><label><input type="radio" name="q9" value="c"> to</label></div>
+<div class="q" data-answer="b"><b>10. 21:30 =</b><label><input type="radio" name="q10" value="a"> twenty to nine</label><label><input type="radio" name="q10" value="b"> half past nine</label><label><input type="radio" name="q10" value="c"> half past ten</label></div>
+</div>
+<button onclick="grade()">صحح إجاباتي</button> <button class="secondary" onclick="resetQuiz()">إعادة الاختبار</button><div id="score" class="result"></div>
+<h3>إجابات نموذجية سريعة للحفظ</h3>
+<details><summary>كيف أجيب عن سؤال Panther: How many seats?</summary><p class="en">It has eight seats.</p></details>
+<details><summary>كيف أجيب عن سؤال مدة الضمان؟</summary><p class="en">It has a four-year warranty.</p></details>
+<details><summary>كيف أحوّل There is إلى سؤال؟</summary><p class="en">Is there ...?</p></details>
+<details><summary>ما تركيب المضارع المستمر؟</summary><p class="en">Subject + am/is/are + verb-ing.</p></details>
+</section>
+<footer>ملزمة اللغة الإنجليزية – الثالث المتوسط<br><span class="teacher">إعداد الأستاذ طه خليل المحمدي</span><br>تصميم وبرمجة: <a class="office" href="https://www.instagram.com/b9.is/" target="_blank" rel="noopener noreferrer">مكتب الطائي</a></footer>
+</main>
+<script>
+document.querySelectorAll('main table').forEach(t=>{if(!t.parentElement.classList.contains('table-scroll')){const w=document.createElement('div');w.className='table-scroll';t.parentNode.insertBefore(w,t);w.appendChild(t);}});
+document.querySelectorAll('main section').forEach(s=>s.classList.add('reveal-ready'));
+if ('IntersectionObserver' in window) {
+  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}}),{threshold:.08});
+  document.querySelectorAll('main section').forEach(s=>revealObserver.observe(s));
+} else { document.querySelectorAll('main section').forEach(s=>s.classList.add('visible')); }
+let printDetailsState=[];
+function printUnit(){
+  document.querySelectorAll('main section').forEach(s=>s.style.display='');
+  printDetailsState=[...document.querySelectorAll('details')].map(d=>d.open);
+  document.querySelectorAll('details').forEach(d=>d.open=true);
+  window.print();
+}
+window.addEventListener('afterprint',()=>{
+  document.querySelectorAll('details').forEach((d,i)=>d.open=!!printDetailsState[i]);
+  printDetailsState=[];
+});
+function filterContent(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('main section').forEach(s=>{s.style.display=(!q||s.innerText.toLowerCase().includes(q))?'':'none';});}
+function grade(){let total=10,score=0;document.querySelectorAll('#quiz .q').forEach((q,i)=>{let v=q.querySelector('input:checked');let ok=v&&v.value===q.dataset.answer; if(ok)score++;q.style.borderRight=ok?'4px solid #239b67':'4px solid #d66';});document.getElementById('score').textContent='نتيجتك: '+score+' من '+total+' ('+Math.round(score/total*100)+'٪)';}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('#quiz .q').forEach(q=>q.style.borderRight='');document.getElementById('score').textContent='';}
+</script>
+</body></html>
