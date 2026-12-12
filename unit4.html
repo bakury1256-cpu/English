@@ -1,55 +1,280 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unit 4 | الملزمة الإلكترونية إنكليزي الثالث المتوسط</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>اللغة الإنجليزية | الثالث المتوسط – الوحدة الرابعة | إعداد الأستاذ طه خليل المحمدي</title>
+<style>
+:root{--green:#8b5cf6;--green2:#22d3ee;--gold:#f6c85f;--ink:#f3f2ff;--muted:#b5b5d0;--paper:#080b1b;--card:#12162b;--line:#303451;--soft:#202545;--shadow:0 18px 50px #0008}
+*{box-sizing:border-box}
+html{width:100%;max-width:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;min-width:0;min-height:100vh;margin:0;background:radial-gradient(ellipse at 12% 8%,#25205a 0,transparent 32%),radial-gradient(ellipse at 90% 40%,#0d4352 0,transparent 28%),#080b1b;color:var(--ink);font-family:"Cairo",sans-serif;line-height:1.9;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+body:before{background:#8b5cf6;top:10%;right:-180px}
+body:after{background:#06b6d4;bottom:4%;left:-190px;animation-delay:-7s}
+@keyframes drift{from{transform:translate3d(0,-20px,0) scale(.9)}to{transform:translate3d(35px,35px,0) scale(1.18)}}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#11132d 0%,#28205a 48%,#07566a 100%);border-bottom:1px solid #ffffff30;padding:54px 18px 42px}
+header:before{content:"";position:absolute;inset:-50%;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 44px,#ffffff08 45px 46px);transform:rotate(-8deg);animation:shimmer 22s linear infinite}
+header:after{content:"✦";position:absolute;left:9%;top:18%;font-size:90px;color:#ffffff12;animation:spin 24s linear infinite}
+@keyframes shimmer{to{background-position:500px 0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{width:100%;max-width:1100px;margin:auto;padding:0 16px}
+.eyebrow{color:#ffe19a;font-size:13px;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:clamp(25px,4vw,40px);margin:5px 0;color:#fff;text-shadow:0 5px 30px #9b8cff80;letter-spacing:.2px}
+.hero p{margin:4px 0;color:#e3e6ff}
+.tag{display:inline-block;background:#ffffff12;border:1px solid #ffffff38;backdrop-filter:blur(8px);border-radius:30px;padding:6px 14px;margin:8px 4px 0 0;font-size:13px}
+.brandline{margin-top:17px;color:#e9e8ff;font-size:14px}
+.brandline strong{color:#ffe19a}
+nav{position:sticky;top:0;z-index:10;background:#0d1024eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(16px);box-shadow:0 8px 30px #0004}
+.navinner{display:flex;gap:8px;overflow:auto;padding:10px 0;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.navinner a{white-space:nowrap;text-decoration:none;color:#dcdcff;font-size:13px;font-weight:bold;padding:7px 12px;border-radius:22px;background:#1c2140;border:1px solid #ffffff12;transition:.2s}
+.navinner a:hover{background:linear-gradient(100deg,#7048d8,#087c91);color:white;transform:translateY(-2px)}
+main{padding:24px 0 55px;min-width:0}
+.intro,section{background:linear-gradient(145deg,#171b34f5,#101429f5);border:1px solid #ffffff16;border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px);min-width:0;overflow-wrap:anywhere}
+.intro{border-right:4px solid var(--gold);padding:16px 18px;margin-bottom:20px}
+section{scroll-margin-top:80px;padding:20px;margin:18px 0;opacity:0;transform:translateY(24px);animation:riseIn .7s ease forwards}
+section:nth-of-type(1){animation-delay:.05s}
+section:nth-of-type(2){animation-delay:.1s}
+@keyframes riseIn{to{opacity:1;transform:translateY(0)}}
+section.reveal-ready{animation:none;opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+section.reveal-ready.visible{opacity:1;transform:translateY(0)}
+h2{font-size:23px;color:#d8caff;margin:0 0 12px}
+h3{font-size:18px;color:#80eaff;margin:18px 0 8px}
+h4{margin:8px 0;color:#f2dcff}
+.lessonhead{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff1b;padding-bottom:12px;margin-bottom:14px}
+.num{background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 5px 18px #8b5cf650;color:white;border-radius:12px;padding:4px 12px;font-weight:bold}
+.sub,.trans,footer{color:#b7bad5}
+.sub{font-size:13px}
+.trans{font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.mini{background:linear-gradient(145deg,#202644,#151a31);border:1px solid #ffffff15;padding:13px;border-radius:15px;min-width:0;overflow-wrap:anywhere;transition:transform .25s,border-color .25s,box-shadow .25s}
+.mini:hover{transform:translateY(-5px);border-color:#8b5cf6;box-shadow:0 12px 28px #0005}
+.en{direction:ltr;text-align:left;font-family:"Poppins","Cairo",sans-serif;font-weight:600;color:#8cecff;overflow-wrap:anywhere;word-break:normal}
+.rule{background:#1b2840;border-right:4px solid #22d3ee;color:#e8eaff;padding:12px 14px;border-radius:10px;margin:10px 0}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:520px;border-collapse:collapse;margin:12px 0;font-size:14px;color:#e9eaff}
+td,th{border:1px solid #343a5b;padding:9px;text-align:center}
+th{background:#27264c;color:#ffe19a}
+details{border:1px solid #343a5b;border-radius:10px;padding:10px 13px;margin:9px 0;background:#171b34}
+summary{cursor:pointer;color:#8cecff;font-weight:bold}
+button{font-family:"Cairo",sans-serif;border:0;min-height:42px;background:linear-gradient(110deg,#7651df,#087e9a);box-shadow:0 5px 16px #0004;color:#fff;padding:9px 15px;border-radius:9px;cursor:pointer;font-weight:bold;max-width:100%;font-size:16px;touch-action:manipulation;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.13)}
+button.secondary{background:#272c4b;color:#e4e4ff}
+.q{padding:13px 0;border-bottom:1px dashed #343a5b}
+.q:last-child{border:0}
+.q label{display:block;margin:5px 0;cursor:pointer}
+.result{font-weight:bold;margin-top:12px;color:#8cecff}
+input[type=search]{font-family:"Cairo",sans-serif;width:100%;padding:12px 14px;background:#11162c;border:1px solid #42496d;color:#fff;border-radius:10px;font-size:16px;margin:10px 0;max-width:100%;touch-action:manipulation}
+input{accent-color:#8b5cf6}
+footer{text-align:center;font-size:13px;margin-top:25px;padding:30px 18px 40px;border-top:1px solid #ffffff18;line-height:2.2}
+footer .teacher{color:#ffe19a;font-weight:900;font-size:17px}
+footer .office{display:inline-block;color:#101329;background:linear-gradient(100deg,#ffe08a,#f6c85f);padding:7px 17px;border-radius:30px;text-decoration:none;font-weight:900;margin:8px 0;transition:.2s}
+footer .office:hover{transform:scale(1.05)}
+@media(max-width:768px){
+ .wrap{padding-left:13px;padding-right:13px}
+ header{padding:38px 14px 30px}
+ .hero h1{font-size:clamp(23px,6vw,34px);line-height:1.5}
+ .hero p{font-size:15px}
+ .navinner{gap:6px;padding:8px 0}
+ .navinner a{font-size:12px;padding:8px 11px}
+ main{padding-top:16px}
+ section{margin:13px 0;padding:15px;border-radius:16px}
+ h2{font-size:clamp(19px,4.8vw,23px)}
+ h3{font-size:17px}
+ .lessonhead{gap:9px;align-items:flex-start}
+ .print-tools{align-items:stretch!important}
+ .print-tools input{min-width:100%!important}
+ .print-tools button{width:100%}
+ footer{padding:24px 12px}
+}
+@media(max-width:380px){
+ .wrap{padding-left:10px;padding-right:10px}
+ .tag{font-size:11px;padding:5px 9px}
+ section{padding:12px}
+ .num{padding:3px 9px}
+ .grid{grid-template-columns:1fr}
+}
+@media(hover:none){.mini:hover,button:hover,footer .office:hover{transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}section{opacity:1;transform:none}}
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;color:#111!important;overflow:visible!important;font-family:"Cairo",sans-serif!important}
+  body:before,body:after,header:before,header:after{display:none!important}
+  header{background:#fff!important;color:#111!important;border:0!important;border-bottom:2px solid #222!important;padding:10px 0!important}
+  .hero h1,.hero p,.eyebrow,.brandline,.brandline strong{color:#111!important;text-shadow:none!important}
+  .tag{background:#eee!important;color:#111!important;border:1px solid #aaa!important}
+  nav,.print-tools,button,.result{display:none!important}
+  main.wrap{max-width:none!important;padding:0!important}
+  .intro,section,.mini,details,.rule{background:#fff!important;color:#111!important;box-shadow:none!important;backdrop-filter:none!important;border:1px solid #bbb!important;break-inside:avoid;opacity:1!important;transform:none!important;animation:none!important}
+  h2,h3,h4,.en,.trans,summary,footer,.teacher{color:#111!important}
+  th{background:#eee!important;color:#111!important}
+  td,th{border:1px solid #999!important}
+  details{break-inside:avoid}
+  details:not([open])>*:not(summary){display:block!important}
+  a{color:#111!important;text-decoration:none!important}
+  section{margin:10px 0!important;padding:12px!important}
+  .grid{grid-template-columns:repeat(2,1fr)!important}
+}
+</style>
 </head>
-<body data-unit="4">
+<body>
+<header><div class="wrap hero">
+<div class="eyebrow">ملزمة تعليمية تفاعلية • المنهج العراقي</div>
+<h1>اللغة الإنجليزية – الثالث المتوسط</h1>
+<p>Unit 4: Fun with English | مراجعة شاملة للوحدات 1–3</p>
+<span class="tag">مراجعة + ملخصات</span><span class="tag">تمارين وحلول</span><span class="tag">وزاريات شائعة</span><span class="tag">اختبارات تفاعلية</span>
+<div class="brandline">إعداد الملزمة: <strong>الأستاذ طه خليل المحمدي</strong></div>
+</div></header>
 
-  <header>
-    <div class="header-container">
-      <div class="brand-title">
-        <h1>الملزمة الإلكترونية الشاملة <span>English for Iraq</span></h1>
-        <p>الصف الثالث المتوسط — شرح جميع المواضيع + حلول كتاب النشاط + الأسئلة الوزارية لكل وحدة</p>
-        <p style="font-size:0.82rem; margin-top:0.35rem;">
-          صفحات الوحدات المستقلة: <a href="index.html" style="color:#fff; font-weight:700;">الرئيسية</a> | <span class="en"><a href="unit1.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 1</a> | <a href="unit2.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 2</a> | <a href="unit3.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 3</a> | <a href="unit4.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 4</a> | <a href="unit5.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 5</a> | <a href="unit6.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 6</a> | <a href="unit7.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 7</a> | <a href="unit8.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 8</a></span>
-        </p>
-      </div>
-      <div class="header-actions">
-        <button class="btn btn-gold" id="toggleAllAnswersBtn">إظهار جميع الإجابات الوزارية</button>
-        <button class="btn btn-outline" onclick="window.print()">🖨️ طباعة / حفظ PDF</button>
-      </div>
-    </div>
-  </header>
+<nav><div class="wrap navinner">
+<a href="#start">ابدأ هنا</a>
+<a href="#vocab">مراجعة المفردات والأفعال</a>
+<a href="#grammar-rev">مراجعة القواعد الأساسية</a>
+<a href="#tenses">المضارع المستمر والبسيط</a>
+<a href="#conditionals">الشرط الأول والمقارنة</a>
+<a href="#stories">مراجعة القصص والإنشاء</a>
+<a href="#exam">الوزاريات والاختبار</a>
+</div></nav>
 
-  <nav class="unit-nav">
-    <div class="unit-nav-inner" id="unitNav"></div>
-  </nav>
+<main class="wrap">
+<div class="intro" id="start"><h2>شلون تستخدم الوحدة الرابعة؟</h2>
+الوحدة الرابعة (<strong>Fun with English</strong>) هي وحدة مراجعة وتثبيت للمهارات والقواعد والقصص والإنشاء التي درستها في الوحدات الأولى والثانية والثالثة. راجع القواعد والمفردات والنماذج هنا ثم اختبر نفسك في الاختبار التفاعلي.
+</div>
 
-  <main class="container">
-    <div class="toolbar">
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="ابحث عن قاعدة، تمرين، كلمة، أو سؤال وزاري داخل الوحدة..." />
-      </div>
-      <div class="section-filters">
-        <button class="filter-pill active" data-filter="all">الكل</button>
-        <button class="filter-pill" data-filter="grammar">الشرح والقواعد</button>
-        <button class="filter-pill" data-filter="reading">القطع والقصص</button>
-        <button class="filter-pill" data-filter="ab">حلول النشاط</button>
-        <button class="filter-pill" data-filter="ministerial">الوزاريات</button>
-      </div>
-    </div>
+<div class="print-tools" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px">
+<input type="search" id="search" placeholder="ابحث داخل الوحدة الرابعة: there is, let's, if, past, falcon, kareem..." oninput="filterContent()" style="flex:1;min-width:220px;margin:0">
+<button type="button" class="print-unit" onclick="printUnit()">🖨️ طباعة الوحدة كاملة</button>
+</div>
 
-    <div id="contentArea"></div>
-  </main>
+<section id="vocab">
+<div class="lessonhead"><span class="num">1</span><div><h2>مراجعة المفردات والأفعال المركبة</h2><div class="sub">تثبيت أهم الكلمات والتراكيب من الوحدات 1–3</div></div></div>
+<div class="grid">
+<div class="mini"><b class="en">escalator / lift</b><br>سلم كهربائي / مصعد</div>
+<div class="mini"><b class="en">airbags / GPS / warranty</b><br>وسائد هوائية / تحديد مواقع / ضمان</div>
+<div class="mini"><b class="en">camping / fishing</b><br>تخييم / صيد السمك</div>
+<div class="mini"><b class="en">falcon / wildlife</b><br>صقر / حياة برية</div>
+<div class="mini"><b class="en">waterproof / lightweight</b><br>مقاوم للماء / خفيف الوزن</div>
+<div class="mini"><b class="en">hard-working / helpful</b><br>مجتهد / متعاون</div>
+</div>
+<div class="rule"><b>تذكير سريع بالأفعال والصفات:</b><br>• بعد <span class="en">How about / like / love / enjoy / hate</span> نستخدم غالباً <span class="en">verb + ing</span>.<br>• بعد <span class="en">Let's / Why don't we / Would you like to</span> نستخدم <span class="en">فعل مجرد</span>.</div>
+</section>
 
-  <footer>
-    <p>الملزمة الإلكترونية التفاعلية لمادة اللغة الإنكليزية — الصف الثالث المتوسط (المنهج العراقي)</p>
-  </footer>
+<section id="grammar-rev">
+<div class="lessonhead"><span class="num">2</span><div><h2>مراجعة القواعد الأساسية</h2><div class="sub">There is/are، إعطاء الأسباب، الوصف المؤدب، وترتيب الصفات</div></div></div>
+<table>
+<tr><th>الموضوع</th><th>القاعدة المختصرة</th><th>مثال تطبيقي</th></tr>
+<tr><td>وصف الأماكن</td><td class="en">There is (مفرد) / There are (جمع) + It has</td><td class="en">There is an information desk.</td></tr>
+<tr><td>إعطاء الأسباب</td><td class="en">to + فعل مجرد / so that + فاعل + can/can't</td><td class="en">Cars have GPS so that drivers can't get lost.</td></tr>
+<tr><td>الوصف المؤدب</td><td class="en">not very + صفة إيجابية / not very good at</td><td class="en">He is not very clever.</td></tr>
+<tr><td>ترتيب الصفات</td><td class="en">رأي/جمال ← شكل/حجم ← لون ← مادة/جنسية</td><td class="en">beautiful curly black hair</td></tr>
+</table>
+</section>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<section id="tenses">
+<div class="lessonhead"><span class="num">3</span><div><h2>المضارع المستمر والبسيط والاقتراحات</h2><div class="sub">تحديد الزمن الصحيح حسب الكلمات الدالة والأدوات</div></div></div>
+<div class="rule"><b>مفاتيح الحل السريع:</b><br>• وجود <span class="en">now / at the moment / at this moment</span> غالباً يشير إلى <span class="en">am/is/are + verb-ing</span>.<br>• الاقتراح: <span class="en">Let's + مجرد</span> / <span class="en">Why don't we + مجرد?</span> / <span class="en">How about + ing?</span>.<br>• الدعوة: <span class="en">Would you like to + مجرد ...?</span>.</div>
+<div class="mini"><p class="en">1. Let's (go / going / gone) to the mall.</p><b>الحل:</b> go</div>
+<div class="mini"><p class="en">2. Listen! Someone (knock / is knocking / knocked) at the door.</p><b>الحل:</b> is knocking</div>
+</section>
+
+<section id="conditionals">
+<div class="lessonhead"><span class="num">4</span><div><h2>الشرط الأول، المقارنة والمفاضلة، والضمائر</h2><div class="sub">ترابط القواعد في الوحدة الثالثة</div></div></div>
+<div class="rule"><b>الشرط الأول:</b> <span class="en">If + Present Simple , Subject + will/won't + base verb</span>.<br><b>الاحتمال:</b> <span class="en">might / might not + base verb</span>.</div>
+<table>
+<tr><th>النوع</th><th>الاستخدام</th><th>مثال</th></tr>
+<tr><td>مقارنة (Comparative)</td><td>مقارنة بين اثنين (-er / more ... than)</td><td class="en">Snakes are more dangerous than beetles.</td></tr>
+<tr><td>مفاضلة (Superlative)</td><td>الأكثر ضمن مجموعة (the + -est / most)</td><td class="en">The falcon is the fastest living thing.</td></tr>
+<tr><td>ضمائر التملك</td><td>تأتي وحدها دون اسم بعدها</td><td class="en">This bag is mine.</td></tr>
+</table>
+</section>
+
+<section id="stories">
+<div class="lessonhead"><span class="num">5</span><div><h2>مراجعة القصص والإنشاء</h2><div class="sub">أهم النقاط التي تتكرر في الامتحان</div></div></div>
+<ul>
+<li><b>سيارة العام (Panther 3.0D):</b> تتسع لـ 8 أشخاص، هجينة، موفرة للوقود، ولها ضمان 4 سنوات.</li>
+<li><b>الصقور (Falconry):</b> الصقر أسرع كائن حي (ينقض بأكثر من 240 كم/ساعة)، وأفضل صقر هو <span class="en">Saker falcon</span>.</li>
+<li><b>الزبون المحظوظ (Kareem):</b> أحب القصص الكوميدية، وادخر المال لشراء كتاب <span class="en">Al-Nawab</span>، وكان الزبون رقم <span class="en">50</span>.</li>
+<li><b>الإنشاء:</b> تدرب على كتابة رسالة دعوة لصديق (الوحدة 2) وفقرة عن حقيقة أو حياة برية (الوحدة 3).</li>
+</ul>
+</section>
+
+<section id="exam">
+<div class="lessonhead"><span class="num">★</span><div><h2>اختبار مراجعة شامل – الوحدة الرابعة</h2><div class="sub">10 أسئلة متنوعة لاختبار جاهزيتك</div></div></div>
+<div id="quiz">
+<div class="q" data-answer="b"><b>1. ______ any sweet shops in the mall?</b><label><input type="radio" name="q1" value="a"> Is there</label><label><input type="radio" name="q1" value="b"> Are there</label><label><input type="radio" name="q1" value="c"> There is</label></div>
+<div class="q" data-answer="a"><b>2. How about ______ a film tonight?</b><label><input type="radio" name="q2" value="a"> watching</label><label><input type="radio" name="q2" value="b"> watch</label><label><input type="radio" name="q2" value="c"> watched</label></div>
+<div class="q" data-answer="c"><b>3. Cars have airbags ______ keep passengers safe.</b><label><input type="radio" name="q3" value="a"> because</label><label><input type="radio" name="q3" value="b"> so that</label><label><input type="radio" name="q3" value="c"> to</label></div>
+<div class="q" data-answer="b"><b>4. If we don't hurry, we ______ miss the bus.</b><label><input type="radio" name="q4" value="a"> did</label><label><input type="radio" name="q4" value="b"> will</label><label><input type="radio" name="q4" value="c"> were</label></div>
+<div class="q" data-answer="a"><b>5. She is lazy. (More polite): She is ______.</b><label><input type="radio" name="q5" value="a"> not very hard-working</label><label><input type="radio" name="q5" value="b"> very lazy</label><label><input type="radio" name="q5" value="c"> not hard-working very</label></div>
+<div class="q" data-answer="c"><b>6. The Panther 3.0D has seats for ______ people.</b><label><input type="radio" name="q6" value="a"> four</label><label><input type="radio" name="q6" value="b"> six</label><label><input type="radio" name="q6" value="c"> eight</label></div>
+<div class="q" data-answer="b"><b>7. Whose pen is this? It's ______.</b><label><input type="radio" name="q7" value="a"> my</label><label><input type="radio" name="q7" value="b"> mine</label><label><input type="radio" name="q7" value="c"> me</label></div>
+<div class="q" data-answer="a"><b>8. Why don't we ______ for a picnic?</b><label><input type="radio" name="q8" value="a"> go</label><label><input type="radio" name="q8" value="b"> going</label><label><input type="radio" name="q8" value="c"> went</label></div>
+<div class="q" data-answer="c"><b>9. Kareem wanted to be customer number ______.</b><label><input type="radio" name="q9" value="a"> 15</label><label><input type="radio" name="q9" value="b"> 25</label><label><input type="radio" name="q9" value="c"> 50</label></div>
+<div class="q" data-answer="b"><b>10. People ______ live on other planets in the future.</b><label><input type="radio" name="q10" value="a"> must</label><label><input type="radio" name="q10" value="b"> might</label><label><input type="radio" name="q10" value="c"> are</label></div>
+</div>
+<button onclick="grade()">صحح إجاباتي</button> <button class="secondary" onclick="resetQuiz()">إعادة الاختبار</button><div id="score" class="result"></div>
+
+<h3>إجابات نموذجية سريعة للحفظ</h3>
+<details><summary>ما هدف الوحدة الرابعة (Fun with English)؟</summary><p class="en">It reviews vocabulary, grammar rules, stories, and writing from Units 1 to 3.</p></details>
+<details><summary>كيف أختار بين (to) و(so that) في إعطاء السبب؟</summary><p class="en">Use (to + base verb) for purpose, and (so that + subject + can/can't + verb) for result/ability.</p></details>
+</section>
+
+<footer>ملزمة اللغة الإنجليزية – الثالث المتوسط (الوحدة الرابعة)<br><span class="teacher">إعداد الأستاذ طه خليل المحمدي</span><br>تصميم وبرمجة: <a class="office" href="https://www.instagram.com/b9.is/" target="_blank" rel="noopener noreferrer">مكتب الطائي</a></footer>
+</main>
+
+<script>
+document.querySelectorAll('main table').forEach(t=>{
+  if(!t.parentElement.classList.contains('table-scroll')){
+    const w=document.createElement('div');
+    w.className='table-scroll';
+    t.parentNode.insertBefore(w,t);
+    w.appendChild(t);
+  }
+});
+document.querySelectorAll('main section').forEach(s=>s.classList.add('reveal-ready'));
+if ('IntersectionObserver' in window) {
+  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}
+  }),{threshold:.08});
+  document.querySelectorAll('main section').forEach(s=>revealObserver.observe(s));
+} else {
+  document.querySelectorAll('main section').forEach(s=>s.classList.add('visible'));
+}
+let printDetailsState=[];
+function printUnit(){
+  document.querySelectorAll('main section').forEach(s=>s.style.display='');
+  printDetailsState=[...document.querySelectorAll('details')].map(d=>d.open);
+  document.querySelectorAll('details').forEach(d=>d.open=true);
+  window.print();
+}
+window.addEventListener('afterprint',()=>{
+  document.querySelectorAll('details').forEach((d,i)=>d.open=!!printDetailsState[i]);
+  printDetailsState=[];
+});
+function filterContent(){
+  const q=document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('main section').forEach(s=>{
+    s.style.display=(!q||s.innerText.toLowerCase().includes(q))?'':'none';
+  });
+}
+function grade(){
+  let total=10,score=0;
+  document.querySelectorAll('#quiz .q').forEach(q=>{
+    let v=q.querySelector('input:checked');
+    let ok=v&&v.value===q.dataset.answer;
+    if(ok)score++;
+    q.style.borderRight=ok?'4px solid #239b67':'4px solid #d66';
+  });
+  document.getElementById('score').textContent='نتيجتك: '+score+' من '+total+' ('+Math.round(score/total*100)+'٪)';
+}
+function resetQuiz(){
+  document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);
+  document.querySelectorAll('#quiz .q').forEach(q=>q.style.borderRight='');
+  document.getElementById('score').textContent='';
+}
+</script>
+</body></html>
