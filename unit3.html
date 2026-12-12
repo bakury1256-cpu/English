@@ -1,55 +1,347 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unit 3 | الملزمة الإلكترونية إنكليزي الثالث المتوسط</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>اللغة الإنجليزية | الثالث المتوسط – الوحدة الثالثة | إعداد الأستاذ طه خليل المحمدي</title>
+<style>
+:root{--green:#8b5cf6;--green2:#22d3ee;--gold:#f6c85f;--ink:#f3f2ff;--muted:#b5b5d0;--paper:#080b1b;--card:#12162b;--line:#303451;--soft:#202545;--shadow:0 18px 50px #0008}
+*{box-sizing:border-box}
+html{width:100%;max-width:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;min-width:0;min-height:100vh;margin:0;background:radial-gradient(ellipse at 12% 8%,#25205a 0,transparent 32%),radial-gradient(ellipse at 90% 40%,#0d4352 0,transparent 28%),#080b1b;color:var(--ink);font-family:"Cairo",sans-serif;line-height:1.9;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+body:before{background:#8b5cf6;top:10%;right:-180px}
+body:after{background:#06b6d4;bottom:4%;left:-190px;animation-delay:-7s}
+@keyframes drift{from{transform:translate3d(0,-20px,0) scale(.9)}to{transform:translate3d(35px,35px,0) scale(1.18)}}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#11132d 0%,#28205a 48%,#07566a 100%);border-bottom:1px solid #ffffff30;padding:54px 18px 42px}
+header:before{content:"";position:absolute;inset:-50%;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 44px,#ffffff08 45px 46px);transform:rotate(-8deg);animation:shimmer 22s linear infinite}
+header:after{content:"✦";position:absolute;left:9%;top:18%;font-size:90px;color:#ffffff12;animation:spin 24s linear infinite}
+@keyframes shimmer{to{background-position:500px 0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{width:100%;max-width:1100px;margin:auto;padding:0 16px}
+.eyebrow{color:#ffe19a;font-size:13px;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:clamp(25px,4vw,40px);margin:5px 0;color:#fff;text-shadow:0 5px 30px #9b8cff80;letter-spacing:.2px}
+.hero p{margin:4px 0;color:#e3e6ff}
+.tag{display:inline-block;background:#ffffff12;border:1px solid #ffffff38;backdrop-filter:blur(8px);border-radius:30px;padding:6px 14px;margin:8px 4px 0 0;font-size:13px}
+.brandline{margin-top:17px;color:#e9e8ff;font-size:14px}
+.brandline strong{color:#ffe19a}
+nav{position:sticky;top:0;z-index:10;background:#0d1024eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(16px);box-shadow:0 8px 30px #0004}
+.navinner{display:flex;gap:8px;overflow:auto;padding:10px 0;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.navinner a{white-space:nowrap;text-decoration:none;color:#dcdcff;font-size:13px;font-weight:bold;padding:7px 12px;border-radius:22px;background:#1c2140;border:1px solid #ffffff12;transition:.2s}
+.navinner a:hover{background:linear-gradient(100deg,#7048d8,#087c91);color:white;transform:translateY(-2px)}
+main{padding:24px 0 55px;min-width:0}
+.intro,section{background:linear-gradient(145deg,#171b34f5,#101429f5);border:1px solid #ffffff16;border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px);min-width:0;overflow-wrap:anywhere}
+.intro{border-right:4px solid var(--gold);padding:16px 18px;margin-bottom:20px}
+section{scroll-margin-top:80px;padding:20px;margin:18px 0;opacity:0;transform:translateY(24px);animation:riseIn .7s ease forwards}
+section:nth-of-type(1){animation-delay:.05s}
+section:nth-of-type(2){animation-delay:.1s}
+@keyframes riseIn{to{opacity:1;transform:translateY(0)}}
+section.reveal-ready{animation:none;opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+section.reveal-ready.visible{opacity:1;transform:translateY(0)}
+h2{font-size:23px;color:#d8caff;margin:0 0 12px}
+h3{font-size:18px;color:#80eaff;margin:18px 0 8px}
+h4{margin:8px 0;color:#f2dcff}
+.lessonhead{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff1b;padding-bottom:12px;margin-bottom:14px}
+.num{background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 5px 18px #8b5cf650;color:white;border-radius:12px;padding:4px 12px;font-weight:bold}
+.sub,.trans,footer{color:#b7bad5}
+.sub{font-size:13px}
+.trans{font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.mini{background:linear-gradient(145deg,#202644,#151a31);border:1px solid #ffffff15;padding:13px;border-radius:15px;min-width:0;overflow-wrap:anywhere;transition:transform .25s,border-color .25s,box-shadow .25s}
+.mini:hover{transform:translateY(-5px);border-color:#8b5cf6;box-shadow:0 12px 28px #0005}
+.en{direction:ltr;text-align:left;font-family:"Poppins","Cairo",sans-serif;font-weight:600;color:#8cecff;overflow-wrap:anywhere;word-break:normal}
+.rule{background:#1b2840;border-right:4px solid #22d3ee;color:#e8eaff;padding:12px 14px;border-radius:10px;margin:10px 0}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:520px;border-collapse:collapse;margin:12px 0;font-size:14px;color:#e9eaff}
+td,th{border:1px solid #343a5b;padding:9px;text-align:center}
+th{background:#27264c;color:#ffe19a}
+details{border:1px solid #343a5b;border-radius:10px;padding:10px 13px;margin:9px 0;background:#171b34}
+summary{cursor:pointer;color:#8cecff;font-weight:bold}
+button{font-family:"Cairo",sans-serif;border:0;min-height:42px;background:linear-gradient(110deg,#7651df,#087e9a);box-shadow:0 5px 16px #0004;color:#fff;padding:9px 15px;border-radius:9px;cursor:pointer;font-weight:bold;max-width:100%;font-size:16px;touch-action:manipulation;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.13)}
+button.secondary{background:#272c4b;color:#e4e4ff}
+.q{padding:13px 0;border-bottom:1px dashed #343a5b}
+.q:last-child{border:0}
+.q label{display:block;margin:5px 0;cursor:pointer}
+.result{font-weight:bold;margin-top:12px;color:#8cecff}
+input[type=search]{font-family:"Cairo",sans-serif;width:100%;padding:12px 14px;background:#11162c;border:1px solid #42496d;color:#fff;border-radius:10px;font-size:16px;margin:10px 0;max-width:100%;touch-action:manipulation}
+input{accent-color:#8b5cf6}
+footer{text-align:center;font-size:13px;margin-top:25px;padding:30px 18px 40px;border-top:1px solid #ffffff18;line-height:2.2}
+footer .teacher{color:#ffe19a;font-weight:900;font-size:17px}
+footer .office{display:inline-block;color:#101329;background:linear-gradient(100deg,#ffe08a,#f6c85f);padding:7px 17px;border-radius:30px;text-decoration:none;font-weight:900;margin:8px 0;transition:.2s}
+footer .office:hover{transform:scale(1.05)}
+@media(max-width:768px){
+ .wrap{padding-left:13px;padding-right:13px}
+ header{padding:38px 14px 30px}
+ .hero h1{font-size:clamp(23px,6vw,34px);line-height:1.5}
+ .hero p{font-size:15px}
+ .navinner{gap:6px;padding:8px 0}
+ .navinner a{font-size:12px;padding:8px 11px}
+ main{padding-top:16px}
+ section{margin:13px 0;padding:15px;border-radius:16px}
+ h2{font-size:clamp(19px,4.8vw,23px)}
+ h3{font-size:17px}
+ .lessonhead{gap:9px;align-items:flex-start}
+ .print-tools{align-items:stretch!important}
+ .print-tools input{min-width:100%!important}
+ .print-tools button{width:100%}
+ footer{padding:24px 12px}
+}
+@media(max-width:380px){
+ .wrap{padding-left:10px;padding-right:10px}
+ .tag{font-size:11px;padding:5px 9px}
+ section{padding:12px}
+ .num{padding:3px 9px}
+ .grid{grid-template-columns:1fr}
+}
+@media(hover:none){.mini:hover,button:hover,footer .office:hover{transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}section{opacity:1;transform:none}}
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;color:#111!important;overflow:visible!important;font-family:"Cairo",sans-serif!important}
+  body:before,body:after,header:before,header:after{display:none!important}
+  header{background:#fff!important;color:#111!important;border:0!important;border-bottom:2px solid #222!important;padding:10px 0!important}
+  .hero h1,.hero p,.eyebrow,.brandline,.brandline strong{color:#111!important;text-shadow:none!important}
+  .tag{background:#eee!important;color:#111!important;border:1px solid #aaa!important}
+  nav,.print-tools,button,.result{display:none!important}
+  main.wrap{max-width:none!important;padding:0!important}
+  .intro,section,.mini,details,.rule{background:#fff!important;color:#111!important;box-shadow:none!important;backdrop-filter:none!important;border:1px solid #bbb!important;break-inside:avoid;opacity:1!important;transform:none!important;animation:none!important}
+  h2,h3,h4,.en,.trans,summary,footer,.teacher{color:#111!important}
+  th{background:#eee!important;color:#111!important}
+  td,th{border:1px solid #999!important}
+  details{break-inside:avoid}
+  details:not([open])>*:not(summary){display:block!important}
+  a{color:#111!important;text-decoration:none!important}
+  section{margin:10px 0!important;padding:12px!important}
+  .grid{grid-template-columns:repeat(2,1fr)!important}
+}
+</style>
 </head>
-<body data-unit="3">
+<body>
+<header><div class="wrap hero">
+<div class="eyebrow">ملزمة تعليمية تفاعلية • المنهج العراقي</div>
+<h1>اللغة الإنجليزية – الثالث المتوسط</h1>
+<p>Unit 3: Our world | شرح تفصيلي من الصفر</p>
+<span class="tag">شرح + ملخصات</span><span class="tag">تمارين وحلول</span><span class="tag">وزاريات شائعة</span><span class="tag">اختبارات تفاعلية</span>
+<div class="brandline">إعداد الملزمة: <strong>الأستاذ طه خليل المحمدي</strong></div>
+</div></header>
 
-  <header>
-    <div class="header-container">
-      <div class="brand-title">
-        <h1>الملزمة الإلكترونية الشاملة <span>English for Iraq</span></h1>
-        <p>الصف الثالث المتوسط — شرح جميع المواضيع + حلول كتاب النشاط + الأسئلة الوزارية لكل وحدة</p>
-        <p style="font-size:0.82rem; margin-top:0.35rem;">
-          صفحات الوحدات المستقلة: <a href="index.html" style="color:#fff; font-weight:700;">الرئيسية</a> | <span class="en"><a href="unit1.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 1</a> | <a href="unit2.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 2</a> | <a href="unit3.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 3</a> | <a href="unit4.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 4</a> | <a href="unit5.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 5</a> | <a href="unit6.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 6</a> | <a href="unit7.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 7</a> | <a href="unit8.html" style="color:#e6cf8b; text-decoration:none; margin:0 4px;">Unit 8</a></span>
-        </p>
-      </div>
-      <div class="header-actions">
-        <button class="btn btn-gold" id="toggleAllAnswersBtn">إظهار جميع الإجابات الوزارية</button>
-        <button class="btn btn-outline" onclick="window.print()">🖨️ طباعة / حفظ PDF</button>
-      </div>
-    </div>
-  </header>
+<nav><div class="wrap navinner">
+<a href="#start">ابدأ هنا</a>
+<a href="#wildlife">Lesson 1: Wildlife</a>
+<a href="#if1">Lesson 2: First Conditional</a>
+<a href="#life">Lesson 3: Our life in the future</a>
+<a href="#job">Lesson 4: A job interview</a>
+<a href="#proverbs">Lesson 5: Wise sayings</a>
+<a href="#life-story">Lesson 6: A life in the desert</a>
+<a href="#school">Lesson 7: A school trip</a>
+<a href="#writing">Lesson 8: Writing about a fact</a>
+<a href="#exam">الوزاريات والاختبار</a>
+</div></nav>
 
-  <nav class="unit-nav">
-    <div class="unit-nav-inner" id="unitNav"></div>
-  </nav>
+<main class="wrap">
+<div class="intro" id="start"><h2>شلون تستخدم الملزمة؟</h2>
+اقرأ القاعدة والشرح أولاً، ثم احفظ المفردات والنماذج، وبعدها حل التمارين والاختبار التفاعلي بنفسك قبل فتح الإجابات. الوحدة الثالثة تركز على الحياة البرية، الجملة الشرطية الأولى، التوقعات المستقبلية، الضمائر، والقصص والإنشاء.
+</div>
 
-  <main class="container">
-    <div class="toolbar">
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="ابحث عن قاعدة، تمرين، كلمة، أو سؤال وزاري داخل الوحدة..." />
-      </div>
-      <div class="section-filters">
-        <button class="filter-pill active" data-filter="all">الكل</button>
-        <button class="filter-pill" data-filter="grammar">الشرح والقواعد</button>
-        <button class="filter-pill" data-filter="reading">القطع والقصص</button>
-        <button class="filter-pill" data-filter="ab">حلول النشاط</button>
-        <button class="filter-pill" data-filter="ministerial">الوزاريات</button>
-      </div>
-    </div>
+<div class="print-tools" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px">
+<input type="search" id="search" placeholder="ابحث داخل الوحدة الثالثة: if, will, might, wildlife, pronouns..." oninput="filterContent()" style="flex:1;min-width:220px;margin:0">
+<button type="button" class="print-unit" onclick="printUnit()">🖨️ طباعة الوحدة كاملة</button>
+</div>
 
-    <div id="contentArea"></div>
-  </main>
+<section id="wildlife">
+<div class="lessonhead"><span class="num">1</span><div><h2>Lesson 1: Wildlife</h2><div class="sub">الحياة البرية والحيوانات والبيئة</div></div></div>
+<h3>أولاً: مفردات الحياة البرية</h3>
+<div class="grid">
+<div class="mini"><b class="en">wildlife</b><br>الحياة البرية</div>
+<div class="mini"><b class="en">gazelle</b><br>غزال</div>
+<div class="mini"><b class="en">owl</b><br>بومة</div>
+<div class="mini"><b class="en">hawk</b><br>صقر / جارح</div>
+<div class="mini"><b class="en">deer</b><br>أيل / غزال بري</div>
+<div class="mini"><b class="en">mosquito</b><br>بعوضة</div>
+<div class="mini"><b class="en">bat</b><br>خفاش</div>
+<div class="mini"><b class="en">rat</b><br>جرذ / فأر</div>
+<div class="mini"><b class="en">hunt</b><br>يصطاد</div>
+<div class="mini"><b class="en">habitat</b><br>موطن طبيعي</div>
+<div class="mini"><b class="en">crop</b><br>محصول زراعي</div>
+<div class="mini"><b class="en">wildlife reserve</b><br>محمية طبيعية</div>
+</div>
+<h3>ثانياً: مقارنة الصفات في الحياة البرية</h3>
+<div class="rule"><b>انتبه للصفة المناسبة:</b> نستخدم <span class="en">more ... than</span> للصفات الطويلة (أكثر من مقطع واحد)، ونضيف <span class="en">-er than</span> للصفات القصيرة مع مراعاة قواعد الإملاء.</div>
+<div class="mini"><p class="en">1. Snakes are (more dangerous / dangerouser) than beetles.</p><b>الحل:</b> more dangerous – لأن dangerous صفة طويلة.</div>
+<div class="mini"><p class="en">2. A bear is (bigger / more big) than a wolf.</p><b>الحل:</b> bigger – لأن big صفة قصيرة تنتهي بساكن مسبوق بعلة فنضاعف الحرف الأخير.</div>
+</section>
 
-  <footer>
-    <p>الملزمة الإلكترونية التفاعلية لمادة اللغة الإنكليزية — الصف الثالث المتوسط (المنهج العراقي)</p>
-  </footer>
+<section id="if1">
+<div class="lessonhead"><span class="num">2</span><div><h2>Lesson 2: First Conditional</h2><div class="sub">الجملة الشرطية الأولى للتعبير عن النتائج المحتملة</div></div></div>
+<h3>القاعدة الأساسية للشرط الأول</h3>
+<p>نستخدم <b class="en">First Conditional</b> للحديث عن نتيجة محتملة في المستقبل إذا تحقق شرط معين.</p>
+<div class="rule"><b>التركيب:</b><br><span class="en">If + Present Simple (مضارع بسيط) , Subject + will / won't + verb (مجرد)</span></div>
+<table><tr><th>جزء الجملة</th><th>الزمن أو الصيغة</th><th>مثال</th></tr>
+<tr><td class="en">If-clause</td><td>Present Simple</td><td class="en">If we don't protect wildlife,</td></tr>
+<tr><td class="en">Main clause</td><td>will / won't + base verb</td><td class="en">many animals will disappear.</td></tr></table>
+<div class="rule"><b>تذكر المضارع البسيط مع (If):</b> إذا كان الفاعل مفرداً (<span class="en">he, she, it</span>) نضيف <span class="en">-s/-es</span> للفعل، وفي النفي نستخدم <span class="en">doesn't</span> للمفرد و<span class="en">don't</span> للجمع مع فعل مجرد.</div>
+<h3>أمثلة وزارية محلولة</h3>
+<ul>
+<li><span class="en">If there (be) fewer snakes, there will be more rats.</span> → <b class="en">are</b> (لأن fewer snakes جمع في المضارع البسيط).</li>
+<li><span class="en">If people (not stop) hunting, animals will disappear.</span> → <b class="en">don't stop</b></li>
+<li><span class="en">If I have enough money, I (buy) a new bike.</span> → <b class="en">will buy</b></li>
+</ul>
+</section>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<section id="life">
+<div class="lessonhead"><span class="num">3</span><div><h2>Lesson 3: Our life in the future</h2><div class="sub">حياتنا في المستقبل – التوقعات و(will / might) والضمائر</div></div></div>
+<h3>أولاً: استخدام (will / won't) و(might / might not)</h3>
+<table><tr><th>الأداة</th><th>درجة التأكد</th><th>مثال</th></tr>
+<tr><td class="en">will / won't</td><td>توقع أكيد أو شبه مؤكد</td><td class="en">Robots will do many jobs.</td></tr>
+<tr><td class="en">might / might not</td><td>احتمالية (ربما / قد لا)</td><td class="en">People might live on the moon.</td></tr></table>
+<h3>ثانياً: الضمائر Pronouns (فاعل، مفعول به، تملك)</h3>
+<div class="table-scroll">
+<table><tr><th>ضمائر الفاعل (Subject)</th><th>ضمائر المفعول به (Object)</th><th>صفات التملك (Possessive Adj.)</th><th>ضمائر التملك (Possessive Pronouns)</th></tr>
+<tr><td class="en">I</td><td class="en">me</td><td class="en">my</td><td class="en">mine</td></tr>
+<tr><td class="en">he</td><td class="en">him</td><td class="en">his</td><td class="en">his</td></tr>
+<tr><td class="en">she</td><td class="en">her</td><td class="en">her</td><td class="en">hers</td></tr>
+<tr><td class="en">it</td><td class="en">it</td><td class="en">its</td><td class="en">its</td></tr>
+<tr><td class="en">we</td><td class="en">us</td><td class="en">our</td><td class="en">ours</td></tr>
+<tr><td class="en">they</td><td class="en">them</td><td class="en">their</td><td class="en">theirs</td></tr></table>
+</div>
+<div class="rule"><b>فرق سريع مهم:</b> صفة التملك (<span class="en">my, his, her, our, their</span>) يأتي بعدها اسم غالباً، أما ضمير التملك (<span class="en">mine, hers, ours, theirs</span>) فيأتي وحده دون اسم بعده.</div>
+</section>
+
+<section id="job">
+<div class="lessonhead"><span class="num">4</span><div><h2>Lesson 4: A job interview</h2><div class="sub">مقابلة عمل – مهارات التواصل والإجابة الواضحة</div></div></div>
+<h3>مفردات وتعبيرات مقابلة العمل</h3>
+<div class="grid">
+<div class="mini"><b class="en">interview</b><br>مقابلة</div>
+<div class="mini"><b class="en">experience</b><br>خبرة</div>
+<div class="mini"><b class="en">skill</b><br>مهارة</div>
+<div class="mini"><b class="en">polite</b><br>مؤدب / لبِق</div>
+<div class="mini"><b class="en">confident</b><br>واثق من نفسه</div>
+<div class="mini"><b class="en">punctual</b><br>ملتزم بالوقت</div>
+</div>
+<p>في مقابلة العمل أو المواقف الرسمية نستخدم جملاً واضحة ومهذبة، ونجيب عن الأسئلة مباشرة دون إطالة مملة أو غموض.</p>
+</section>
+
+<section id="proverbs">
+<div class="lessonhead"><span class="num">5</span><div><h2>Lesson 5: Wise sayings</h2><div class="sub">أقوال وحكم مأثورة – فهم المعنى والمغزى</div></div></div>
+<h3>حكم وأقوال مهمة</h3>
+<ul>
+<li><b class="en">Prevention is better than cure.</b> – الوقاية خير من العلاج.</li>
+<li><b class="en">Actions speak louder than words.</b> – الأفعال أبلغ من الأقوال.</li>
+<li><b class="en">Practice makes perfect.</b> – الممارسة تصنع الإتقان.</li>
+</ul>
+<p>يركز هذا الدرس على فهم الفكرة العامة من العبارات والحكم القصيرة وربطها بالمواقف الحياتية المناسبة.</p>
+</section>
+
+<section id="life-story">
+<div class="lessonhead"><span class="num">6</span><div><h2>Lesson 6: A life in the desert</h2><div class="sub">حياة في الصحراء – نمط الحياة والبيئة</div></div></div>
+<h3>ملخص الأفكار الرئيسية</h3>
+<p>يستعرض هذا الدرس تفاصيل الحياة اليومية في البيئة الصحراوية، وكيف يتكيف الناس والحيوانات مع الحرارة، المياه المحدودة، والمسافات الواسعة باستخدام وسائل وأساليب عملية مناسبة.</p>
+<div class="grid">
+<div class="mini"><b class="en">desert</b><br>صحراء</div>
+<div class="mini"><b class="en">camel</b><br>جمل</div>
+<div class="mini"><b class="en">oasis</b><br>واحة</div>
+<div class="mini"><b class="en">shade</b><br>ظل</div>
+</div>
+</section>
+
+<section id="school">
+<div class="lessonhead"><span class="num">7</span><div><h2>Lesson 7: A school trip</h2><div class="sub">رحلة مدرسية – نص القصة والأسئلة</div></div></div>
+<h3>ملخص قصة (A School Trip / رحلة مدرسية)</h3>
+<ul><li>تتناول القصة رحلة مدرسية نظمها المعلم والطلاب إلى موقع طبيعي أو تاريخي، وتوضح أهمية الالتزام بالتعليمات والعمل الجماعي.</li><li>خلال الرحلة يتعلم الطلاب معلومات جديدة من الملاحظة المباشرة وتدوين الملاحظات، ويواجهون موقفاً يتطلب تعاوناً وسرعة تصرف.</li></ul>
+<details><summary>Why are school trips useful for students?</summary><p class="en">They help students learn in real situations and work together.</p></details>
+<details><summary>What should students do during a school trip?</summary><p class="en">Follow the teacher's instructions and stay with the group.</p></details>
+</section>
+
+<section id="writing">
+<div class="lessonhead"><span class="num">8</span><div><h2>Lesson 8: Writing about a fact</h2><div class="sub">إنشاء الوحدة الثالثة – كتابة فقرة عن حقيقة أو حياة برية</div></div></div>
+<h3>نموذج إنشاء الوحدة الثالثة (فقرة عن الحياة البرية / حقيقة علمية)</h3>
+<div class="mini">
+<h4 class="en">Wildlife in the Marshlands</h4>
+<p class="en">The marshlands in southern Iraq are a very important habitat for wildlife. Many birds, fish, and animals live there. If we protect the marshes and stop pollution, more rare birds and animals will return. People should take care of the environment because it helps keep nature balanced for the future.</p>
+<p class="trans"><b>الترجمة:</b> تمثل الأهوار في جنوب العراق موطناً مهماً جداً للحياة البرية، إذ تعيش فيها طيور وأسماك وحيوانات كثيرة. إذا قمنا بحماية الأهوار وأوقفنا التلوث، ستعود المزيد من الطيور والحيوانات النادرة. يجب على الناس الاهتمام بالبيئة لأن ذلك يساعد في الحفاظ على توازن الطبيعة للمستقبل.</p>
+</div>
+</section>
+
+<section id="exam">
+<div class="lessonhead"><span class="num">★</span><div><h2>مراجعة وزارية واختبار الوحدة الثالثة</h2><div class="sub">أسئلة اختيارية على الشرط الأول، التوقعات، الضمائر، والقصص</div></div></div>
+<h3>اختبار تفاعلي – اختر الإجابة الصحيحة</h3>
+<div id="quiz">
+<div class="q" data-answer="b"><b>1. If we ______ the environment, animals will be safe.</b><label><input type="radio" name="q1" value="a"> protect</label><label><input type="radio" name="q1" value="b"> protect</label><label><input type="radio" name="q1" value="c"> protected</label></div>
+<div class="q" data-answer="a"><b>2. If she studies hard, she ______ pass the exam.</b><label><input type="radio" name="q2" value="a"> will</label><label><input type="radio" name="q2" value="b"> did</label><label><input type="radio" name="q2" value="c"> is</label></div>
+<div class="q" data-answer="c"><b>3. People ______ travel in flying cars in the future. (Possibility)</b><label><input type="radio" name="q3" value="a"> must</label><label><input type="radio" name="q3" value="b"> are</label><label><input type="radio" name="q3" value="c"> might</label></div>
+<div class="q" data-answer="b"><b>4. This book is ______, not yours.</b><label><input type="radio" name="q4" value="a"> my</label><label><input type="radio" name="q4" value="b"> mine</label><label><input type="radio" name="q4" value="c"> me</label></div>
+<div class="q" data-answer="a"><b>5. Snakes are ______ than beetles.</b><label><input type="radio" name="q5" value="a"> more dangerous</label><label><input type="radio" name="q5" value="b"> dangerouser</label><label><input type="radio" name="q5" value="c"> most dangerous</label></div>
+<div class="q" data-answer="c"><b>6. If there are fewer birds, there ______ more insects.</b><label><input type="radio" name="q6" value="a"> was</label><label><input type="radio" name="q6" value="b"> were</label><label><input type="radio" name="q6" value="c"> will be</label></div>
+<div class="q" data-answer="b"><b>7. We gave ______ our homework on time.</b><label><input type="radio" name="q7" value="a"> he</label><label><input type="radio" name="q7" value="b"> him</label><label><input type="radio" name="q7" value="c"> his</label></div>
+<div class="q" data-answer="a"><b>8. "Prevention is better than ______."</b><label><input type="radio" name="q8" value="a"> cure</label><label><input type="radio" name="q8" value="b"> play</label><label><input type="radio" name="q8" value="c"> travel</label></div>
+<div class="q" data-answer="c"><b>9. If people ______ hunting, wildlife will survive.</b><label><input type="radio" name="q9" value="a"> doesn't stop</label><label><input type="radio" name="q9" value="b"> not stop</label><label><input type="radio" name="q9" value="c"> don't stop</label></div>
+<div class="q" data-answer="b"><b>10. That is ______ bag; I bought it yesterday.</b><label><input type="radio" name="q10" value="a"> mine</label><label><input type="radio" name="q10" value="b"> my</label><label><input type="radio" name="q10" value="c"> me</label></div>
+</div>
+<button onclick="grade()">صحح إجاباتي</button> <button class="secondary" onclick="resetQuiz()">إعادة الاختبار</button><div id="score" class="result"></div>
+
+<h3>إجابات نموذجية سريعة للحفظ</h3>
+<details><summary>ما قاعدة الجملة الشرطية الأولى؟</summary><p class="en">If + Present Simple , Subject + will / won't + base verb.</p></details>
+<details><summary>متى نستخدم (might) بدلاً من (will)؟</summary><p class="en">We use might to talk about something possible in the future, not certain.</p></details>
+<details><summary>ما الفرق بين صفة التملك وضمير التملك؟</summary><p class="en">Possessive adjectives (my, her) come before a noun; possessive pronouns (mine, hers) stand alone.</p></details>
+</section>
+
+<footer>ملزمة اللغة الإنجليزية – الثالث المتوسط (الوحدة الثالثة)<br><span class="teacher">إعداد الأستاذ طه خليل المحمدي</span><br>تصميم وبرمجة: <a class="office" href="https://www.instagram.com/b9.is/" target="_blank" rel="noopener noreferrer">مكتب الطائي</a></footer>
+</main>
+
+<script>
+document.querySelectorAll('main table').forEach(t=>{
+  if(!t.parentElement.classList.contains('table-scroll')){
+    const w=document.createElement('div');
+    w.className='table-scroll';
+    t.parentNode.insertBefore(w,t);
+    w.appendChild(t);
+  }
+});
+document.querySelectorAll('main section').forEach(s=>s.classList.add('reveal-ready'));
+if ('IntersectionObserver' in window) {
+  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}
+  }),{threshold:.08});
+  document.querySelectorAll('main section').forEach(s=>revealObserver.observe(s));
+} else {
+  document.querySelectorAll('main section').forEach(s=>s.classList.add('visible'));
+}
+let printDetailsState=[];
+function printUnit(){
+  document.querySelectorAll('main section').forEach(s=>s.style.display='');
+  printDetailsState=[...document.querySelectorAll('details')].map(d=>d.open);
+  document.querySelectorAll('details').forEach(d=>d.open=true);
+  window.print();
+}
+window.addEventListener('afterprint',()=>{
+  document.querySelectorAll('details').forEach((d,i)=>d.open=!!printDetailsState[i]);
+  printDetailsState=[];
+});
+function filterContent(){
+  const q=document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('main section').forEach(s=>{
+    s.style.display=(!q||s.innerText.toLowerCase().includes(q))?'':'none';
+  });
+}
+function grade(){
+  let total=10,score=0;
+  document.querySelectorAll('#quiz .q').forEach(q=>{
+    let v=q.querySelector('input:checked');
+    let ok=v&&v.value===q.dataset.answer;
+    if(ok)score++;
+    q.style.borderRight=ok?'4px solid #239b67':'4px solid #d66';
+  });
+  document.getElementById('score').textContent='نتيجتك: '+score+' من '+total+' ('+Math.round(score/total*100)+'٪)';
+}
+function resetQuiz(){
+  document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);
+  document.querySelectorAll('#quiz .q').forEach(q=>q.style.borderRight='');
+  document.getElementById('score').textContent='';
+}
+</script>
+</body></html>
