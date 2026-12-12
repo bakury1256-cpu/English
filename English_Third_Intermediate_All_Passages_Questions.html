@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>جميع أسئلة القطع والقصص – الثالث المتوسط | إعداد الأستاذ طه خليل المحمدي</title>
+<style>
+:root{--green:#8b5cf6;--green2:#22d3ee;--gold:#f6c85f;--ink:#f3f2ff;--muted:#b5b5d0;--paper:#080b1b;--card:#12162b;--line:#303451;--soft:#202545;--shadow:0 18px 50px #0008}
+*{box-sizing:border-box}
+html{width:100%;max-width:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;min-width:0;min-height:100vh;margin:0;background:radial-gradient(ellipse at 12% 8%,#25205a 0,transparent 32%),radial-gradient(ellipse at 90% 40%,#0d4352 0,transparent 28%),#080b1b;color:var(--ink);font-family:"Cairo",sans-serif;line-height:1.9;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none;z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+body:before{background:#8b5cf6;top:10%;right:-180px}
+body:after{background:#06b6d4;bottom:4%;left:-190px;animation-delay:-7s}
+@keyframes drift{from{transform:translate3d(0,-20px,0) scale(.9)}to{transform:translate3d(35px,35px,0) scale(1.18)}}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#11132d 0%,#28205a 48%,#07566a 100%);border-bottom:1px solid #ffffff30;padding:54px 18px 42px}
+header:before{content:"";position:absolute;inset:-50%;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 44px,#ffffff08 45px 46px);transform:rotate(-8deg);animation:shimmer 22s linear infinite}
+header:after{content:"✦";position:absolute;left:9%;top:18%;font-size:90px;color:#ffffff12;animation:spin 24s linear infinite}
+@keyframes shimmer{to{background-position:500px 0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wrap{width:100%;max-width:1100px;margin:auto;padding:0 16px}
+.eyebrow{color:#ffe19a;font-size:13px;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:clamp(25px,4vw,40px);margin:5px 0;color:#fff;text-shadow:0 5px 30px #9b8cff80;letter-spacing:.2px}
+.hero p{margin:4px 0;color:#e3e6ff}
+.tag{display:inline-block;background:#ffffff12;border:1px solid #ffffff38;backdrop-filter:blur(8px);border-radius:30px;padding:6px 14px;margin:8px 4px 0 0;font-size:13px}
+.brandline{margin-top:17px;color:#e9e8ff;font-size:14px}
+.brandline strong{color:#ffe19a}
+nav{position:sticky;top:0;z-index:10;background:#0d1024eF;border-bottom:1px solid #ffffff18;backdrop-filter:blur(16px);box-shadow:0 8px 30px #0004}
+.navinner{display:flex;gap:8px;overflow:auto;padding:10px 0;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.navinner a{white-space:nowrap;text-decoration:none;color:#dcdcff;font-size:13px;font-weight:bold;padding:7px 12px;border-radius:22px;background:#1c2140;border:1px solid #ffffff12;transition:.2s}
+.navinner a:hover{background:linear-gradient(100deg,#7048d8,#087c91);color:white;transform:translateY(-2px)}
+main{padding:24px 0 55px;min-width:0}
+.intro,section{background:linear-gradient(145deg,#171b34f5,#101429f5);border:1px solid #ffffff16;border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(12px);min-width:0;overflow-wrap:anywhere}
+.intro{border-right:4px solid var(--gold);padding:16px 18px;margin-bottom:20px}
+section{scroll-margin-top:80px;padding:20px;margin:18px 0;opacity:0;transform:translateY(24px);animation:riseIn .7s ease forwards}
+section:nth-of-type(1){animation-delay:.05s}
+section:nth-of-type(2){animation-delay:.1s}
+@keyframes riseIn{to{opacity:1;transform:translateY(0)}}
+section.reveal-ready{animation:none;opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+section.reveal-ready.visible{opacity:1;transform:translateY(0)}
+h2{font-size:23px;color:#d8caff;margin:0 0 12px}
+h3{font-size:18px;color:#80eaff;margin:18px 0 8px}
+.lessonhead{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff1b;padding-bottom:12px;margin-bottom:14px}
+.num{background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 5px 18px #8b5cf650;color:white;border-radius:12px;padding:4px 12px;font-weight:bold}
+.sub{color:#b7bad5;font-size:13px}
+.qa{background:#171b34;border:1px solid #343a5b;border-radius:12px;padding:12px 14px;margin:10px 0}
+.qa .q-en{direction:ltr;text-align:left;font-family:"Poppins","Cairo",sans-serif;font-weight:700;color:#ffe19a;margin-bottom:4px}
+.qa .a-en{direction:ltr;text-align:left;font-family:"Poppins","Cairo",sans-serif;font-weight:600;color:#8cecff;margin-bottom:4px}
+.qa .a-ar{color:#d8d9f3;font-size:14px}
+details{border:1px solid #343a5b;border-radius:10px;padding:10px 13px;margin:9px 0;background:#171b34}
+summary{cursor:pointer;color:#8cecff;font-weight:bold}
+button{font-family:"Cairo",sans-serif;border:0;min-height:42px;background:linear-gradient(110deg,#7651df,#087e9a);box-shadow:0 5px 16px #0004;color:#fff;padding:9px 15px;border-radius:9px;cursor:pointer;font-weight:bold;max-width:100%;font-size:16px;touch-action:manipulation;transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.13)}
+button.secondary{background:#272c4b;color:#e4e4ff}
+.q{padding:13px 0;border-bottom:1px dashed #343a5b}
+.q:last-child{border:0}
+.q label{display:block;margin:5px 0;cursor:pointer}
+.result{font-weight:bold;margin-top:12px;color:#8cecff}
+input[type=search]{font-family:"Cairo",sans-serif;width:100%;padding:12px 14px;background:#11162c;border:1px solid #42496d;color:#fff;border-radius:10px;font-size:16px;margin:10px 0;max-width:100%;touch-action:manipulation}
+input{accent-color:#8b5cf6}
+footer{text-align:center;color:#b7bad5;font-size:13px;margin-top:25px;padding:30px 18px 40px;border-top:1px solid #ffffff18;line-height:2.2}
+footer .teacher{color:#ffe19a;font-weight:900;font-size:17px}
+footer .office{display:inline-block;color:#101329;background:linear-gradient(100deg,#ffe08a,#f6c85f);padding:7px 17px;border-radius:30px;text-decoration:none;font-weight:900;margin:8px 0;transition:.2s}
+footer .office:hover{transform:scale(1.05)}
+@media(max-width:768px){
+ .wrap{padding-left:13px;padding-right:13px}
+ header{padding:38px 14px 30px}
+ .hero h1{font-size:clamp(23px,6vw,34px);line-height:1.5}
+ .hero p{font-size:15px}
+ .navinner{gap:6px;padding:8px 0}
+ .navinner a{font-size:12px;padding:8px 11px}
+ main{padding-top:16px}
+ section{margin:13px 0;padding:15px;border-radius:16px}
+ h2{font-size:clamp(19px,4.8vw,23px)}
+ h3{font-size:17px}
+ .lessonhead{gap:9px;align-items:flex-start}
+ .print-tools{align-items:stretch!important}
+ .print-tools input{min-width:100%!important}
+ .print-tools button{width:100%}
+ footer{padding:24px 12px}
+}
+@media(max-width:380px){
+ .wrap{padding-left:10px;padding-right:10px}
+ .tag{font-size:11px;padding:5px 9px}
+ section{padding:12px}
+ .num{padding:3px 9px}
+}
+@media(hover:none){button:hover,footer .office:hover{transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}section{opacity:1;transform:none}}
+@media print{
+  @page{size:A4;margin:14mm}
+  html,body{background:#fff!important;color:#111!important;overflow:visible!important;font-family:"Cairo",sans-serif!important}
+  body:before,body:after,header:before,header:after{display:none!important}
+  header{background:#fff!important;color:#111!important;border:0!important;border-bottom:2px solid #222!important;padding:10px 0!important}
+  .hero h1,.hero p,.eyebrow,.brandline,.brandline strong{color:#111!important;text-shadow:none!important}
+  .tag{background:#eee!important;color:#111!important;border:1px solid #aaa!important}
+  nav,.print-tools,button,.result{display:none!important}
+  main.wrap{max-width:none!important;padding:0!important}
+  .intro,section,.qa,details{background:#fff!important;color:#111!important;box-shadow:none!important;backdrop-filter:none!important;border:1px solid #bbb!important;break-inside:avoid;opacity:1!important;transform:none!important;animation:none!important}
+  h2,h3,.q-en,.a-en,.a-ar,summary,footer,.teacher{color:#111!important}
+  details{break-inside:avoid}
+  details:not([open])>*:not(summary){display:block!important}
+  a{color:#111!important;text-decoration:none!important}
+  section{margin:10px 0!important;padding:12px!important}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+<div class="eyebrow">ملزمة تعليمية تفاعلية • المنهج العراقي</div>
+<h1>اللغة الإنجليزية – الثالث المتوسط</h1>
+<p>All Reading Passages &amp; Stories Questions | جميع أسئلة القطع والقصص شاملة</p>
+<span class="tag">قطع الكتاب والقصص</span><span class="tag">أسئلة وأجوبة كاملة</span><span class="tag">بحث وطباعة</span><span class="tag">اختبار شامل</span>
+<div class="brandline">إعداد الملزمة: <strong>الأستاذ طه خليل المحمدي</strong></div>
+</div></header>
+
+<nav><div class="wrap navinner">
+<a href="#start">ابدأ هنا</a>
+<a href="#panther">سيارة العام (Panther 3.0D)</a>
+<a href="#falconry">الصقور والصقارة (Falconry)</a>
+<a href="#desert">الحياة في الصحراء (Life in the Marsh &amp; Desert)</a>
+<a href="#kareem">الزبون المحظوظ (Kareem)</a>
+<a href="#school-trip">رحلة مدرسية (School Trip)</a>
+<a href="#clever-boy">فتى ذكي (Clever Young Boy)</a>
+<a href="#hard-worker">عامل مجتهد (Hard Worker)</a>
+<a href="#trip-remember">رحلة لا تُنسى (Trip to Remember)</a>
+<a href="#master-quiz">الاختبار الشامل</a>
+</div></nav>
+
+<main class="wrap">
+<div class="intro" id="start"><h2>الموسوعة الكاملة لأسئلة القطع والقصص – الثالث المتوسط</h2>
+هذا الملف يجمع أسئلة وأجوبة قطع الكتاب والقصص الأدبية الأساسية في مكان واحد لتسهيل الحفظ والمراجعة السريعة قبل الامتحان.
+</div>
+
+<div class="print-tools" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px">
+<input type="search" id="search" placeholder="ابحث عن أي قطعة أو سؤال: panther, 8, falcon, 250, kareem, 50, trip, boy, worker..." oninput="filterContent()" style="flex:1;min-width:220px;margin:0">
+<button type="button" class="print-unit" onclick="printUnit()">🖨️ طباعة جميع الأسئلة</button>
+</div>
+
+<section id="panther">
+<div class="lessonhead"><span class="num">1</span><div><h2>قطعة سيارة العام (Panther 3.0D)</h2><div class="sub">مواصفات السيارة ومزايا الأمان والراحة</div></div></div>
+<div class="qa"><div class="q-en">Q1: What is the name of the car of the year?</div><div class="a-en">A: It is the Panther 3.0D.</div><div class="a-ar"><b>الجواب:</b> اسمها بانثر 3.0D.</div></div>
+<div class="qa"><div class="q-en">Q2: How many seats does the Panther 3.0D have?</div><div class="a-en">A: It has eight seats.</div><div class="a-ar"><b>الجواب:</b> تحتوي على ثمانية مقاعد.</div></div>
+<div class="qa"><div class="q-en">Q3: What safety features does it have?</div><div class="a-en">A: It has airbags for the driver and passengers and good safety features.</div><div class="a-ar"><b>الجواب:</b> تحتوي على وسائد هوائية للسائق والركاب ووسائل أمان جيدة.</div></div>
+<div class="qa"><div class="q-en">Q4: Is it expensive or good value for money?</div><div class="a-en">A: It is good value for money.</div><div class="a-ar"><b>الجواب:</b> سعرها مناسب جداً مقابل ما تقدمه من مواصفات.</div></div>
+</section>
+
+<section id="falconry">
+<div class="lessonhead"><span class="num">2</span><div><h2>قطعة الصقور والصقارة (Falconry)</h2><div class="sub">سرعة الصقور، طعامها، وتاريخ الصقارة في الصحراء</div></div></div>
+<div class="qa"><div class="q-en">Q1: What is the fastest living thing in the natural world?</div><div class="a-en">A: The falcon can dive at more than 240 kph.</div><div class="a-ar"><b>الجواب:</b> الصقر هو الأسرع في الطبيعة ويمكن أن ينقض بأكثر من 240 كم/ساعة.</div></div>
+<div class="qa"><div class="q-en">Q2: What did Bedouins use to eat before modern guns and cars?</div><div class="a-en">A: They hunted birds and animals like houbara using falcons.</div><div class="a-ar"><b>الجواب:</b> كانوا يصطادون الطيور والحيوانات مثل الحبارى باستخدام الصقور.</div></div>
+<div class="qa"><div class="q-en">Q3: Why would there be few or no birds left without conservation?</div><div class="a-en">A: Because too many rare birds would be hunted.</div><div class="a-ar"><b>الجواب:</b> لأن صيد الطيور النادرة بكثرة قد يؤدي إلى تناقصها أو انقراضها.</div></div>
+</section>
+
+<section id="desert">
+<div class="lessonhead"><span class="num">3</span><div><h2>قطعة الحياة البرية والصحراء (Wildlife &amp; Desert Life)</h2><div class="sub">تكيف الحيوانات والناس مع البيئة الصحراوية والبرية</div></div></div>
+<div class="qa"><div class="q-en">Q1: Why are desert animals able to survive in hot dry weather?</div><div class="a-en">A: They are adapted to conserve water and cope with high temperatures.</div><div class="a-ar"><b>الجواب:</b> لأنها متكيفة لحفظ الماء وتحمل درجات الحرارة العالية.</div></div>
+<div class="qa"><div class="q-en">Q2: Why is protecting wildlife important?</div><div class="a-en">A: It keeps ecological balance and protects rare species.</div><div class="a-ar"><b>الجواب:</b> يحافظ على التوازن البيئي ويحمي الأنواع النادرة.</div></div>
+</section>
+
+<section id="kareem">
+<div class="lessonhead"><span class="num">4</span><div><h2>الزبون المحظوظ – كريم (Lucky Customer 50)</h2><div class="sub">قصة كريم والكتاب الجديد</div></div></div>
+<div class="qa"><div class="q-en">Q1: Who was Kareem and what did he like reading?</div><div class="a-en">A: He was a schoolboy who loved reading comedy stories.</div><div class="a-ar"><b>الجواب:</b> كان تلميذاً يحب قراءة القصص الكوميدية.</div></div>
+<div class="qa"><div class="q-en">Q2: What was the name of the book Kareem wanted?</div><div class="a-en">A: "Al-Nawab" (the new book by his favourite writer).</div><div class="a-ar"><b>الجواب:</b> كتاب "النواب" للكاتب المفضل لديه.</div></div>
+<div class="qa"><div class="q-en">Q3: What number customer was Kareem?</div><div class="a-en">A: Customer number 50.</div><div class="a-ar"><b>الجواب:</b> الزبون رقم 50.</div></div>
+</section>
+
+<section id="school-trip">
+<div class="lessonhead"><span class="num">5</span><div><h2>رحلة مدرسية (A School Trip)</h2><div class="sub">أهمية الرحلات المدرسية والالتزام بالتعليمات</div></div></div>
+<div class="qa"><div class="q-en">Q1: How do school trips help students?</div><div class="a-en">A: They provide real-life learning, teamwork, and new observations.</div><div class="a-ar"><b>الجواب:</b> توفر تعلماً واقعياً وتعاوناً وملاحظات جديدة.</div></div>
+<div class="qa"><div class="q-en">Q2: What is the benefit of taking notes on a trip?</div><div class="a-en">A: It helps remember key points and write reports easily.</div><div class="a-ar"><b>الجواب:</b> يساعد على تذكر النقاط المهمة وكتابة التقارير بسهولة.</div></div>
+</section>
+
+<section id="clever-boy">
+<div class="lessonhead"><span class="num">6</span><div><h2>فتى صغير ذكي (A Clever Young Boy)</h2><div class="sub">الهدوء وسرعة البديهة في المواقف الطارئة</div></div></div>
+<div class="qa"><div class="q-en">Q1: How did the clever young boy handle an emergency?</div><div class="a-en">A: He stayed calm, thought quickly, and took smart action.</div><div class="a-ar"><b>الجواب:</b> حافظ على هدوئه وفكر بسرعة وتصرف بذكاء.</div></div>
+<div class="qa"><div class="q-en">Q2: What is the main lesson of the story?</div><div class="a-en">A: Calmness and quick thinking help solve emergencies safely.</div><div class="a-ar"><b>الجواب:</b> الهدوء وسرعة التفكير يساعدان في حل الطوارئ بأمان.</div></div>
+</section>
+
+<section id="hard-worker">
+<div class="lessonhead"><span class="num">7</span><div><h2>عامل مجتهد (A Hard Worker)</h2><div class="sub">الاجتهاد والصدق والمثابرة</div></div></div>
+<div class="qa"><div class="q-en">Q1: What makes a worker successful?</div><div class="a-en">A: Hard work, honesty, patience, and responsibility.</div><div class="a-ar"><b>الجواب:</b> الاجتهاد، الصدق، الصبر، وتحمل المسؤولية.</div></div>
+<div class="qa"><div class="q-en">Q2: What does hard work lead to?</div><div class="a-en">A: Success, better skills, and respect.</div><div class="a-ar"><b>الجواب:</b> النجاح وتحسن المهارات والاحترام.</div></div>
+</section>
+
+<section id="trip-remember">
+<div class="lessonhead"><span class="num">8</span><div><h2>رحلة لا تُنسى (A Trip to Remember)</h2><div class="sub">فوائد السفر والتعرف على الأماكن والثقافات</div></div></div>
+<div class="qa"><div class="q-en">Q1: Why was the trip unforgettable?</div><div class="a-en">A: Because it brought new experiences, great places, and happy memories.</div><div class="a-ar"><b>الجواب:</b> لأنها جمعت تجارب جديدة وأماكن رائعة وذكريات سعيدة.</div></div>
+<div class="qa"><div class="q-en">Q2: What do we gain from visiting new countries?</div><div class="a-en">A: New experiences, cultural awareness, and lasting memories.</div><div class="a-ar"><b>الجواب:</b> تجارب جديدة ووعياً ثقافياً وذكريات دائمة.</div></div>
+</section>
+
+<section id="master-quiz">
+<div class="lessonhead"><span class="num">★</span><div><h2>اختبار شامل لجميع القطع والقصص</h2><div class="sub">8 أسئلة مراجعة شاملة</div></div></div>
+<div id="quiz">
+<div class="q" data-answer="b"><b>1. How many seats does the Panther 3.0D have?</b><label><input type="radio" name="q1" value="a"> Four</label><label><input type="radio" name="q1" value="b"> Eight</label><label><input type="radio" name="q1" value="c"> Two</label></div>
+<div class="q" data-answer="c"><b>2. Falcons can dive at more than ______ kph.</b><label><input type="radio" name="q2" value="a"> 90</label><label><input type="radio" name="q2" value="b"> 140</label><label><input type="radio" name="q2" value="c"> 240</label></div>
+<div class="q" data-answer="a"><b>3. Kareem was customer number ______.</b><label><input type="radio" name="q3" value="a"> 50</label><label><input type="radio" name="q3" value="b"> 15</label><label><input type="radio" name="q3" value="c"> 100</label></div>
+<div class="q" data-answer="b"><b>4. What helped the clever young boy in an emergency?</b><label><input type="radio" name="q4" value="a"> Panicking</label><label><input type="radio" name="q4" value="b"> Staying calm and thinking quickly</label><label><input type="radio" name="q4" value="c"> Ignoring the problem</label></div>
+<div class="q" data-answer="c"><b>5. A hard worker succeeds through ______.</b><label><input type="radio" name="q5" value="a"> laziness</label><label><input type="radio" name="q5" value="b"> luck only</label><label><input type="radio" name="q5" value="c"> effort and honesty</label></div>
+<div class="q" data-answer="a"><b>6. School trips help students learn through ______.</b><label><input type="radio" name="q6" value="a"> real experience and teamwork</label><label><input type="radio" name="q6" value="b"> staying at home</label><label><input type="radio" name="q6" value="c"> skipping lessons</label></div>
+</div>
+<button onclick="grade()">صحح إجاباتي</button> <button class="secondary" onclick="resetQuiz()">إعادة الاختبار</button><div id="score" class="result"></div>
+</section>
+
+<footer>جميع أسئلة القطع والقصص – الثالث المتوسط<br><span class="teacher">إعداد الأستاذ طه خليل المحمدي</span><br>تصميم وبرمجة: <a class="office" href="https://www.instagram.com/b9.is/" target="_blank" rel="noopener noreferrer">مكتب الطائي</a></footer>
+</main>
+
+<script>
+document.querySelectorAll('main section').forEach(s=>s.classList.add('reveal-ready'));
+if ('IntersectionObserver' in window) {
+  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}
+  }),{threshold:.08});
+  document.querySelectorAll('main section').forEach(s=>revealObserver.observe(s));
+} else {
+  document.querySelectorAll('main section').forEach(s=>s.classList.add('visible'));
+}
+let printDetailsState=[];
+function printUnit(){
+  document.querySelectorAll('main section').forEach(s=>s.style.display='');
+  printDetailsState=[...document.querySelectorAll('details')].map(d=>d.open);
+  document.querySelectorAll('details').forEach(d=>d.open=true);
+  window.print();
+}
+window.addEventListener('afterprint',()=>{
+  document.querySelectorAll('details').forEach((d,i)=>d.open=!!printDetailsState[i]);
+  printDetailsState=[];
+});
+function filterContent(){
+  const q=document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('main section').forEach(s=>{
+    s.style.display=(!q||s.innerText.toLowerCase().includes(q))?'':'none';
+  });
+}
+function grade(){
+  let total=6,score=0;
+  document.querySelectorAll('#quiz .q').forEach(q=>{
+    let v=q.querySelector('input:checked');
+    let ok=v&&v.value===q.dataset.answer;
+    if(ok)score++;
+    q.style.borderRight=ok?'4px solid #239b67':'4px solid #d66';
+  });
+  document.getElementById('score').textContent='نتيجتك: '+score+' من '+total+' ('+Math.round(score/total*100)+'٪)';
+}
+function resetQuiz(){
+  document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);
+  document.querySelectorAll('#quiz .q').forEach(q=>q.style.borderRight='');
+  document.getElementById('score').textContent='';
+}
+</script>
+</body></html>
